@@ -8,8 +8,8 @@ import { SITE } from "../seo/site";
 
 const EFFECTIVE_DATE_KO = "2026년 6월 13일";
 const EFFECTIVE_DATE_EN = "June 13, 2026";
-const LAST_UPDATED_KO = "2026년 11월 27일";
-const LAST_UPDATED_EN = "November 27, 2026";
+const LAST_UPDATED_KO = "2026년 12월 3일";
+const LAST_UPDATED_EN = "December 3, 2026";
 const ADDRESS_KO = "서울특별시 성북구 보문로29가길 48";
 const ADDRESS_EN = "48 Bomun-ro 29ga-gil, Seongbuk-gu, Seoul, Republic of Korea";
 const BIZ_NO = SITE.operator.bizRegNo;
@@ -356,6 +356,7 @@ export default function PrivacyPage() {
               "Sentry — 오류 · 크래시 진단 (개인식별정보 미포함 설정)",
               "Apple / Google / Kakao — 소셜 로그인",
               "OS 제공사(Apple 등) — 음성 인식 (온디바이스 미지원 시)",
+              "네오사피엔스(Typecast) — 음성 합성: 캐릭터의 이름 인사 (아이 닉네임 글자, 닉네임과 다르게 들렸을 때 아이가 말한 이름 글자 — 음성 · 계정 · 기기 정보 미포함)",
               "(향후) 제3자 AI 처리자 — 상호작용 AI 기능 (데이터 처리계약 체결, 모델 학습 미사용)",
             ]}
           />
@@ -371,6 +372,16 @@ export default function PrivacyPage() {
             음성이 기기를 벗어나지 않으며, 미지원 언어 · 기기에서는 인식을 위해 OS 제공사(Apple
             등)로 전송될 수 있습니다. 어느 경우에도 음성 원본은 자사 서버에 저장하지 않으며,
             인식된 텍스트만 앱 기능 수행에 사용합니다.
+          </P>
+          <P>
+            <strong>캐릭터의 이름 인사.</strong> 앱을 처음 시작할 때 캐릭터 뭉이가 아이의 이름을 불러
+            인사합니다. 이 인사말을 뭉이 목소리로 만들기 위해 보호자가 입력한 아이 닉네임 글자를 음성
+            합성 업체(5조)로 보냅니다. 뭉이의 “넌 이름이 뭐야?”에 아이가 대답한 말은 기기 안에서
+            글자로 바꾸어 이름만 골라내며, 닉네임과 다르게 들렸을 때에만 그 이름 글자를 같은 방법으로
+            보내 한 번 확인합니다. 음성 합성 업체에는 아이의 음성을 보내지 않으며, 이름 글자는 계정 ·
+            기기 정보 없이 보내고 자사 서버에 저장하지 않습니다. 닉네임으로 만든 인사 소리는 해당 기기에만
+            보관하고, 아이가 말한 이름과 그 이름으로 만든 소리는 인사가 끝나면 지웁니다. 이 기능은
+            보호자 동의와 로그인이 있을 때에만 동작하며, 이름을 말하지 않고 넘어갈 수 있습니다.
           </P>
 
           <H3>7. 데이터 보관 및 보안</H3>
@@ -688,6 +699,7 @@ export default function PrivacyPage() {
               "Sentry — error and crash diagnostics (configured without personally identifiable information)",
               "Apple / Google / Kakao — social login",
               "OS providers (Apple, etc.) — speech recognition (when on-device is unsupported)",
+              "Neosapience (Typecast) — speech synthesis for the character’s name greeting (the child’s nickname text and, only when it was heard differently from the nickname, the name text the child said — no voice, account, or device information)",
               "(Future) third-party AI processors — interactive AI features (under a DPA, no model training)",
             ]}
           />
@@ -704,6 +716,19 @@ export default function PrivacyPage() {
             languages or devices, voice may be sent to the OS provider (e.g., Apple) for
             recognition. In all cases, we do not store raw voice recordings on our servers and use
             only the recognized text for app functionality.
+          </P>
+          <P>
+            <strong>The character’s name greeting.</strong> When the app is first started, the
+            character Moong greets the child by name. To produce this greeting in Moong’s voice, the
+            nickname text entered by the guardian is sent to a speech-synthesis provider (Section 5).
+            What the child says in reply to “What’s your name?” is converted to text on the device and
+            only the name is picked out; only when it was heard differently from the nickname is that
+            name text sent the same way, to confirm it once. The child’s voice is never sent to the
+            speech-synthesis provider. The name text is sent without account or device information
+            and is not stored on our servers.
+            The greeting made from the nickname is kept only on that device, and the name the child
+            said and the audio made from it are deleted once the greeting ends. This feature works
+            only with guardian consent and sign-in, and the child can skip saying a name.
           </P>
 
           <H3>7. Data Retention and Security</H3>
