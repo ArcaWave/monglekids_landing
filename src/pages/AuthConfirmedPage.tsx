@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { ArrowLeft, Mail, MailCheck, MailWarning } from "lucide-react";
+import { ArrowLeft, LogIn, Mail, MailCheck, MailWarning } from "lucide-react";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import SEO from "../components/SEO";
@@ -15,7 +15,20 @@ import { readAuthReturn, type AuthReturn } from "../lib/authReturn";
  * "앱으로 돌아가 로그인" 으로 안내만 한다(여기서 로그인하지 않는다).
  * 첫 화면(/)에 인증 값이 붙어 오면 RootLayout 이 이리로 넘긴다 — 규칙은 src/lib/authReturn.ts.
  * (2026-11-26 — 인증 링크를 누르면 홈페이지 첫 화면만 떠서 인증이 안 된 것처럼 보였다)
+ *
+ * 휴대폰·태블릿에서는 '앱에서 로그인하기' 단추로 앱의 로그인 화면을 바로 연다(앱 주소 monglekids://login).
+ * (2026-12-07 Josh — "인증 완료하고 나서 바로 로그인 화면으로 안 넘어간다") 앱이 없는 기기에서는 열리지 않으니
+ * PC 에서는 단추를 숨기고 글로만 안내한다. 기기 판단은 브라우저에서만 한다(미리 만든 화면과 어긋나지 않게).
  */
+
+/** 앱의 로그인 화면 주소 — 앱 app.json scheme "monglekids" + 화면 app/login.tsx */
+const APP_LOGIN_URL = "monglekids://login";
+
+/** 앱을 깔 수 있는 기기(휴대폰·태블릿)인지 — 아이패드는 데스크톱 사파리처럼 'Macintosh' 로 보여 손가락 수로 가른다 */
+function isAppDevice(): boolean {
+  const ua = navigator.userAgent;
+  return /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+}
 
 const COPY = {
   ko: {
@@ -34,6 +47,8 @@ const COPY = {
     noneBody:
       "가입 확인 메일의 링크를 누르면 이 화면에서 결과를 알려 드려요. 앱에서 로그인이 되면 인증이 끝난 거예요.",
     back: "홈으로",
+    openApp: "앱에서 로그인하기",
+    openAppHint: "몽글키즈 앱이 깔린 기기에서 열려요",
   },
   en: {
     seo: "Email verification · MongleKids",
@@ -51,6 +66,8 @@ const COPY = {
     noneBody:
       "Open the link in your sign-up email and this page will show the result. If you can sign in to the app, you're verified.",
     back: "Back to home",
+    openApp: "Sign in on the app",
+    openAppHint: "Opens on a device with the MongleKids app",
   },
 } as const;
 
@@ -61,10 +78,12 @@ export default function AuthConfirmedPage() {
   const { pathname } = useLocation();
   // 미리 만든 화면(SSG)엔 주소 값이 없다 — 브라우저에서 읽기 전까지는 '확인하는 중'
   const [result, setResult] = useState<AuthReturn | null>(null);
+  const [appDevice, setAppDevice] = useState(false);
 
   useEffect(() => {
     const r = readAuthReturn(window.location.search, window.location.hash);
     setResult(r);
+    setAppDevice(isAppDevice());
     // 주소에 남은 code·토큰을 지우고 결과만 남긴다 (공유·방문 기록에 남지 않게)
     if (r !== "none" && window.location.search + window.location.hash !== `?r=${r}`) {
       navigate({ pathname, search: `?r=${r}` }, { replace: true });
@@ -106,6 +125,18 @@ export default function AuthConfirmedPage() {
         <h1 className="mt-6 text-[24px] font-bold text-ink-900">{view.title}</h1>
         {view.body ? (
           <p className="mt-2 text-[15px] leading-relaxed text-ink-600">{view.body}</p>
+        ) : null}
+
+        {appDevice && (result === "ok" || result === "expired") ? (
+          <div className="mt-8 flex flex-col items-center gap-2">
+            <a
+              href={APP_LOGIN_URL}
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-grape-700 px-6 py-3.5 text-[15px] font-semibold text-white transition hover:bg-grape-800 clay-shadow-sm"
+            >
+              <LogIn className="h-4 w-4" /> {c.openApp}
+            </a>
+            <p className="text-[12.5px] text-ink-500">{c.openAppHint}</p>
+          </div>
         ) : null}
 
         <div className="mt-8 flex items-center gap-4">
