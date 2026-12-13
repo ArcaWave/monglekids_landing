@@ -11,7 +11,7 @@ Hello! We're the MongleKids team, and we're genuinely excited to send our very f
 
 AI already knows every answer. So we chose the opposite direction: **not an AI that hands out answers, but an AI friend that asks good questions.** When a child asks "why?", Moong asks back — "what do *you* think?"
 
-MongleKids is a creative-convergence learning service where children aged 4–9 learn through play by talking with AI characters. Building bridges, hunting colors, inventing stories — creativity, thinking, and expression grow along the way.
+MongleKids is a creative-convergence learning service where children aged 3–7 learn through play by talking with AI characters. Building bridges, hunting colors, inventing stories — creativity, thinking, and expression grow along the way.
 
 ## What you'll find in this newsletter
 

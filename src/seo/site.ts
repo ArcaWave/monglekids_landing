@@ -13,7 +13,7 @@ export const SITE = {
   themeColor: "#d09375",
 
   /** OG image — 1200×630 PNG with the real brand lockup (KakaoTalk/FB/X-safe). */
-  ogImage: "/og-image.png",
+  ogImage: "/og-image.png?v=2", // bump v when the image changes: share previews are cached by URL
   /** Square brand mascot for JSON-LD `logo` field */
   logo: "/brand/mascot.png",
 
