@@ -1,6 +1,6 @@
 # MongleKids · 몽글키즈
 
-Play-based creative learning with AI characters, for kids 5–9.
+Play-based creative learning with AI characters, for kids aged 3–7.
 Operated by Arcawave, Inc. — https://www.monglekids.com
 
 ## Stack

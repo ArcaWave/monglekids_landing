@@ -8,8 +8,8 @@ import { SITE } from "../seo/site";
 
 const EFFECTIVE_DATE_KO = "2026년 6월 13일";
 const EFFECTIVE_DATE_EN = "June 13, 2026";
-const LAST_UPDATED_KO = "2026년 12월 3일";
-const LAST_UPDATED_EN = "December 3, 2026";
+const LAST_UPDATED_KO = "2026년 12월 13일";
+const LAST_UPDATED_EN = "December 13, 2026";
 const ADDRESS_KO = "서울특별시 성북구 보문로29가길 48";
 const ADDRESS_EN = "48 Bomun-ro 29ga-gil, Seongbuk-gu, Seoul, Republic of Korea";
 const BIZ_NO = SITE.operator.bizRegNo;
@@ -31,7 +31,7 @@ export default function PrivacyPage() {
     <>
       <SEO
         title="개인정보처리방침 · 몽글키즈 (MongleKids Privacy Policy)"
-        description="몽글키즈(Monglekids) 개인정보처리방침. 아르카웨이브(Arcawave)가 운영하는 만 4–9세 어린이용 창의융합·AI 교육 서비스의 개인정보 수집·이용·보관·보호 정책 (한국어 + English)."
+        description="몽글키즈(Monglekids) 개인정보처리방침. 아르카웨이브(Arcawave)가 운영하는 만 3–7세 어린이용 창의융합·AI 교육 서비스의 개인정보 수집·이용·보관·보호 정책 (한국어 + English)."
         path="/privacy"
         jsonLd={[
           webPageSchema({
@@ -118,7 +118,7 @@ export default function PrivacyPage() {
         {/* ---------- 1. SUMMARY ---------- */}
         <Section id="summary" title="1. 상단 요약 / Summary">
           <P>
-            몽글키즈(Monglekids)는 만 4세부터 9세까지의 어린이를 위한 창의융합(STEAM) 교육
+            몽글키즈(Monglekids)는 만 3세부터 7세까지의 어린이를 위한 창의융합(STEAM) 교육
             서비스입니다. 아이들은 미션 형식으로 다리 만들기, 색 찾기, 손 동작 인식 등 창의적인
             학습 활동을 하고, AI 캐릭터와 소통하며 놀이로 배웁니다. 몽글키즈는 어린이의 개인정보를
             가능한 적게 처리하며, 카메라 영상과 음성 원본은 가능한 한 기기 내부에서만 처리하고
@@ -160,7 +160,9 @@ export default function PrivacyPage() {
           <P>
             몽글키즈는 아이가 카메라로 색을 찾거나 손동작 미션을 할 때 카메라 영상을 저장하지
             않습니다. 카메라·마이크는 손동작 좌표나 인식된 텍스트 같은 “파생 신호”만 만드는 데
-            쓰이고, 원본 영상·사진·음성은 기기 안에서만 처리되며 저장하지 않습니다.
+            쓰입니다. 원본 영상·사진은 기기 안에서만 처리되며, 음성은 가능하면 기기 안에서 처리하고
+            그렇지 않으면 기기 운영체제의 음성 인식(Apple·Google)으로 처리됩니다. 어느 경우에도
+            원본은 저장하지 않습니다.
           </P>
           <P>
             보호자 계정(이메일·소셜 로그인)과 아이 프로필(닉네임, 출생연도, 선택 시 성별),
@@ -172,8 +174,8 @@ export default function PrivacyPage() {
 
           <H3>English Summary</H3>
           <P>
-            Monglekids is a creative-convergence (STEAM) education service for children aged 4 to
-            9. We do not show ads, do not track users for advertising, do not use advertising
+            Monglekids is a creative-convergence (STEAM) education service for children aged 3 to
+            7. We do not show ads, do not track users for advertising, do not use advertising
             identifiers, and do not sell personal information. Raw camera video, photos, and voice
             recordings are processed on device whenever possible and are not stored. We may use
             de-identified, aggregate data and crash-diagnostic information (Sentry) to improve our
@@ -203,7 +205,7 @@ export default function PrivacyPage() {
 
           <H3>1. 개요</H3>
           <P>
-            몽글키즈는 만 4세부터 9세까지의 어린이를 위해 설계된 교육 서비스입니다. 서비스는 미션
+            몽글키즈는 만 3세부터 7세까지의 어린이를 위해 설계된 교육 서비스입니다. 서비스는 미션
             형식의 창의융합(STEAM) 학습 활동을 제공하며, 아이는 AI 캐릭터와 소통하며 놀이로
             배웁니다. 예를 들어 어린이는 다리 만들기, 색 찾기, 손 동작 인식 활동 등을 수행할 수
             있습니다.
@@ -262,8 +264,9 @@ export default function PrivacyPage() {
             ]}
           />
           <P>
-            카메라 영상·사진·음성 원본은 Apple Vision Framework 등 기기 내 처리 기술로 실시간
-            처리되며, 회사 서버로 전송되거나 저장되지 않습니다.
+            카메라 영상·사진 원본은 Apple Vision Framework, MediaPipe 등 기기 내 처리 기술로 실시간
+            처리되며, 회사 서버로 전송되거나 저장되지 않습니다. 음성 원본은 6조에 따라 처리되며,
+            역시 회사 서버로 전송되거나 저장되지 않습니다.
           </P>
 
           <H4>2.5 AI 기능 사용 기록</H4>
@@ -282,7 +285,7 @@ export default function PrivacyPage() {
           <H4>2.7 회사가 수집하지 않는 정보</H4>
           <UL
             items={[
-              "원시 카메라 영상 · 사진, 원시 음성 녹음 (기기 내에서만 처리, 서버 저장 안 함)",
+              "원시 카메라 영상 · 사진, 원시 음성 녹음 (회사 서버로 전송 · 저장하지 않음)",
               "정밀 위치 정보",
               "연락처",
               "광고 추적 식별자 (IDFA, AAID 등)",
@@ -355,7 +358,7 @@ export default function PrivacyPage() {
               "Resend — 이메일 발송 (보호자 이메일 주소, 메일 본문의 아이 닉네임 · 리포트 링크)",
               "Sentry — 오류 · 크래시 진단 (개인식별정보 미포함 설정)",
               "Apple / Google / Kakao — 소셜 로그인",
-              "OS 제공사(Apple 등) — 음성 인식 (온디바이스 미지원 시)",
+              "OS 제공사(Apple · Google) — 음성 인식 (기기 내 인식을 쓸 수 없을 때)",
               "네오사피엔스(Typecast) — 음성 합성: 캐릭터의 이름 인사 (아이 닉네임 글자, 닉네임과 다르게 들렸을 때 아이가 말한 이름 글자 — 음성 · 계정 · 기기 정보 미포함)",
               "(향후) 제3자 AI 처리자 — 상호작용 AI 기능 (데이터 처리계약 체결, 모델 학습 미사용)",
             ]}
@@ -369,8 +372,8 @@ export default function PrivacyPage() {
           <H3>6. 음성 처리</H3>
           <P>
             음성 입력은 기기 운영체제의 음성 인식을 사용합니다. 기기가 온디바이스 인식을 지원하면
-            음성이 기기를 벗어나지 않으며, 미지원 언어 · 기기에서는 인식을 위해 OS 제공사(Apple
-            등)로 전송될 수 있습니다. 어느 경우에도 음성 원본은 자사 서버에 저장하지 않으며,
+            음성이 기기를 벗어나지 않으며, 미지원 언어 · 기기에서는 인식을 위해 OS 제공사(iOS는
+            Apple, Android는 Google)로 전송될 수 있습니다. 어느 경우에도 음성 원본은 자사 서버에 저장하지 않으며,
             인식된 텍스트만 앱 기능 수행에 사용합니다.
           </P>
           <P>
@@ -440,7 +443,7 @@ export default function PrivacyPage() {
               "어린이 개인정보를 필요한 최소한으로만 처리합니다.",
               "광고와 맞춤형 광고를 제공하지 않습니다.",
               "정밀 위치와 연락처를 수집하지 않습니다.",
-              "카메라 · 음성 원본을 기기 내에서만 처리하고 서버에 저장하지 않습니다.",
+              "카메라 원본은 기기 내에서만 처리하고, 카메라 · 음성 원본 모두 회사 서버에 저장하지 않습니다.",
               "외부 링크 · 구매 · 결제 · 설정 등에는 부모 확인(Parental Gate)을 적용하고, 데이터 수집 전 보호자 동의 절차를 둡니다.",
               "아동 관련하여 처리하는 정보는 제2항의 내용과 같으며, 이를 제3자에게 판매하거나 광고 목적으로 사용하지 않습니다.",
             ]}
@@ -542,7 +545,7 @@ export default function PrivacyPage() {
 
           <H3>1. Introduction</H3>
           <P>
-            Monglekids is designed for children aged 4 to 9. The service provides mission-based
+            Monglekids is designed for children aged 3 to 7. The service provides mission-based
             STEAM learning activities, and children learn through play by communicating with AI
             characters — for example, building bridges, finding colors, and recognizing hand
             gestures.
@@ -591,8 +594,8 @@ export default function PrivacyPage() {
           <P>
             The service may use the camera and microphone for color detection, hand-gesture
             recognition, and voice input. In these cases we process only <strong>derived
-            signals</strong>; raw camera video, photos, and voice recordings are processed on
-            device and are not stored.
+            signals</strong>; raw camera video and photos are processed on device, voice is
+            processed as described in Section 6, and no raw media is stored.
           </P>
           <UL
             items={[
@@ -601,9 +604,10 @@ export default function PrivacyPage() {
             ]}
           />
           <P>
-            Raw camera video, photos, and voice are processed in real time using on-device
-            technologies such as Apple Vision Framework and are not uploaded to or stored on our
-            servers.
+            Raw camera video and photos are processed in real time using on-device technologies
+            such as Apple Vision Framework and MediaPipe and are not uploaded to or stored on our
+            servers. Raw voice is handled as described in Section 6 and is likewise never uploaded
+            to or stored on our servers.
           </P>
 
           <H4>2.5 AI Feature Usage Records</H4>
@@ -622,7 +626,7 @@ export default function PrivacyPage() {
           <H4>2.7 Information We Do Not Collect</H4>
           <UL
             items={[
-              "raw camera video and photos, and raw voice recordings (processed on device only, not stored on servers)",
+              "raw camera video and photos, and raw voice recordings (never sent to or stored on our servers)",
               "precise location information",
               "contacts",
               "advertising tracking identifiers (IDFA, AAID, etc.)",
@@ -698,7 +702,7 @@ export default function PrivacyPage() {
               "Resend — email delivery (guardian email address; child nickname and report link in the email body)",
               "Sentry — error and crash diagnostics (configured without personally identifiable information)",
               "Apple / Google / Kakao — social login",
-              "OS providers (Apple, etc.) — speech recognition (when on-device is unsupported)",
+              "OS providers (Apple, Google) — speech recognition (when on-device recognition is unavailable)",
               "Neosapience (Typecast) — speech synthesis for the character’s name greeting (the child’s nickname text and, only when it was heard differently from the nickname, the name text the child said — no voice, account, or device information)",
               "(Future) third-party AI processors — interactive AI features (under a DPA, no model training)",
             ]}
@@ -713,7 +717,7 @@ export default function PrivacyPage() {
           <P>
             Voice input uses the device operating system’s speech recognition. If the device
             supports on-device recognition, voice does not leave the device; for unsupported
-            languages or devices, voice may be sent to the OS provider (e.g., Apple) for
+            languages or devices, voice may be sent to the OS provider (Apple on iOS, Google on Android) for
             recognition. In all cases, we do not store raw voice recordings on our servers and use
             only the recognized text for app functionality.
           </P>
@@ -787,7 +791,7 @@ export default function PrivacyPage() {
               "We process only the minimum information necessary.",
               "We do not provide advertising or targeted advertising.",
               "We do not collect precise location or contacts.",
-              "Raw camera and voice data are processed on device and not stored on our servers.",
+              "Raw camera data is processed on device only, and neither raw camera nor voice data is stored on our servers.",
               "We apply a Parental Gate before external links, purchases, payments, or settings, and obtain guardian consent before collecting data.",
               "The information we process in connection with children is described in Section 2. We do not sell it or use it for advertising purposes.",
             ]}
@@ -1031,13 +1035,13 @@ function ContactRow({ label, value }: { label: string; value: React.ReactNode })
 /* ---------------- summary table data ---------------- */
 
 const SUMMARY_ROWS: { k: string; v: string }[] = [
-  { k: "대상 연령", v: "만 4–9세 어린이를 위한 서비스입니다." },
+  { k: "대상 연령", v: "만 3–7세 어린이를 위한 서비스입니다." },
   { k: "광고", v: "표시하지 않습니다." },
   { k: "추적", v: "광고 목적의 사용자 추적을 하지 않습니다." },
   { k: "광고 식별자", v: "IDFA, AAID 등 광고 식별자를 사용하지 않습니다." },
   {
     k: "카메라 · 음성 원본",
-    v: "저장하지 않습니다. 손동작 좌표 · 인식 텍스트 등 파생 신호만 기기 내에서 처리합니다.",
+    v: "저장하지 않습니다. 카메라는 기기 안에서만 처리하고, 음성은 기기 내 인식을 우선 사용합니다(불가 시 OS 음성 인식).",
   },
   { k: "정밀 위치 · 연락처", v: "수집하지 않습니다." },
   {

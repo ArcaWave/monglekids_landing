@@ -20,7 +20,7 @@ const COPY = {
         items: [
           {
             q: "몽글키즈는 어떤 서비스인가요?",
-            a: "5–9세 아이를 위한 AI 창의 성장 동반자입니다. 매일 도착하는 작은 미션과 AI와의 대화 속에서 창의력 · 질문력 · 자기주도성 · 표현력을 키울 수 있도록 설계된 STEAM · AI 교육 경험을 제공합니다.",
+            a: "만 3–7세 아이를 위한 AI 창의 성장 동반자입니다. 매일 도착하는 작은 미션과 AI와의 대화 속에서 창의력 · 질문력 · 자기주도성 · 표현력을 키울 수 있도록 설계된 STEAM · AI 교육 경험을 제공합니다.",
           },
           {
             q: "AI 튜터와는 어떻게 다른가요?",
@@ -116,7 +116,7 @@ const COPY = {
         items: [
           {
             q: "What is MongleKids?",
-            a: "An AI creative growth companion for kids 5–9. Through daily missions and conversations with an AI friend, kids grow creativity, curiosity, self-direction, and expression — a STEAM and AI learning experience designed around the child.",
+            a: "An AI creative growth companion for kids aged 3–7. Through daily missions and conversations with an AI friend, kids grow creativity, curiosity, self-direction, and expression — a STEAM and AI learning experience designed around the child.",
           },
           {
             q: "How is it different from an AI tutor?",

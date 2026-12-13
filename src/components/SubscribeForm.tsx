@@ -40,7 +40,7 @@ const COPY = {
     ],
     ageRange: "아이 나이 (선택)",
     ageRangePh: "선택해주세요",
-    ageRanges: ["4–5세", "6–7세", "8–9세", "예비 · 기타"],
+    ageRanges: ["3–4세", "5–7세", "8세 이상", "예비 · 기타"],
     interests: "관심 있는 소식 (선택)",
     interestOptions: ["제품 소식", "창의교육 아이디어", "앱 업데이트 · 이벤트"],
     consent:
@@ -82,7 +82,7 @@ const COPY = {
     ],
     ageRange: "Child's age (optional)",
     ageRangePh: "Please select",
-    ageRanges: ["Ages 4–5", "Ages 6–7", "Ages 8–9", "Expecting · Other"],
+    ageRanges: ["Ages 3–4", "Ages 5–7", "Ages 8+", "Expecting · Other"],
     interests: "What interests you? (optional)",
     interestOptions: ["Product news", "Learning ideas", "App updates & events"],
     consent:

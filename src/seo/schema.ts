@@ -56,7 +56,7 @@ export function websiteSchema() {
     name: SITE.brandKo,
     alternateName: SITE.brandEn,
     description:
-      "AI 캐릭터와 함께 소통하는 5–9세 창의융합교육 서비스. 몽글키즈는 아이가 말하고, 만들고, 표현하는 놀이로 창의성 · 사고력 · 표현력 · 사회성 · 정서를 키우는 플랫폼입니다.",
+      "AI 캐릭터와 함께 소통하는 만 3–7세 창의융합교육 서비스. 몽글키즈는 아이가 말하고, 만들고, 표현하는 놀이로 창의성 · 사고력 · 표현력 · 사회성 · 정서를 키우는 플랫폼입니다.",
     inLanguage: ["ko-KR", "en-US"],
     publisher: { "@id": `${SITE.url}/#organization` },
   };
@@ -76,7 +76,7 @@ export function educationalAppSchema() {
     audience: {
       "@type": "EducationalAudience",
       educationalRole: "student",
-      audienceType: "Children aged 5–12, Parents",
+      audienceType: "Children aged 3–7, Parents",
     },
     educationalUse: [
       "Creativity development",
@@ -87,12 +87,12 @@ export function educationalAppSchema() {
       "AI literacy",
     ],
     learningResourceType: "Interactive mission",
-    typicalAgeRange: "5-12",
+    typicalAgeRange: "3-7",
     isAccessibleForFree: true,
     inLanguage: ["ko-KR", "en-US"],
     publisher: { "@id": `${SITE.url}/#organization` },
     description:
-      "몽글키즈(MongleKids)는 AI 캐릭터와 함께 소통하는 5–9세 창의융합교육 서비스입니다. 매일의 놀이 미션 속에서 아이가 말하고, 만들고, 표현하며 창의성 · 사고력 · 표현력 · 사회성 · 정서를 키울 수 있도록 설계되었습니다.",
+      "몽글키즈(MongleKids)는 AI 캐릭터와 함께 소통하는 만 3–7세 창의융합교육 서비스입니다. 매일의 놀이 미션 속에서 아이가 말하고, 만들고, 표현하며 창의성 · 사고력 · 표현력 · 사회성 · 정서를 키울 수 있도록 설계되었습니다.",
   };
 }
 

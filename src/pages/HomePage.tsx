@@ -23,15 +23,15 @@ export default function HomePage() {
     lang === "ko"
       ? {
           title:
-            "몽글키즈 · AI 캐릭터와 소통하는 창의융합교육 | 5–9세 놀이 학습",
+            "몽글키즈 · AI 캐릭터와 소통하는 창의융합교육 | 만 3–7세 놀이 학습",
           description:
-            "몽글키즈는 AI 캐릭터와 함께 소통하는 5–9세 창의융합교육 서비스입니다. 말하고, 만들고, 표현하는 놀이로 창의성 · 사고력 · 표현력 · 사회성 · 정서를 키워요. 부모를 위한 성장 리포트 제공.",
+            "몽글키즈는 AI 캐릭터와 함께 소통하는 만 3–7세 창의융합교육 서비스입니다. 말하고, 만들고, 표현하는 놀이로 창의성 · 사고력 · 표현력 · 사회성 · 정서를 키워요. 부모를 위한 성장 리포트 제공.",
         }
       : {
           title:
-            "MongleKids · Creative Learning with AI Characters for Ages 5–9 | Play-based Education",
+            "MongleKids · Creative Learning with AI Characters for Ages 3–7 | Play-based Education",
           description:
-            "MongleKids is a play-based creative learning service for ages 5–9. Kids talk, make, and express with AI characters — growing creativity, thinking, expression, and social-emotional skills. With reports parents can trust.",
+            "MongleKids is a play-based creative learning service for ages 3–7. Kids talk, make, and express with AI characters — growing creativity, thinking, expression, and social-emotional skills. With reports parents can trust.",
         };
 
   const jsonLd = [

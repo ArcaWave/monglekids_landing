@@ -28,7 +28,7 @@ const COPY = {
       {
         icon: Compass,
         title: "어디로 가는가",
-        body: "5–9세부터 시작해 점차 13세까지 확장합니다. 단편적 학습 앱이 아니라, 아이의 관심사와 표현이 시간 위에 쌓이는 ‘아이만의 성장 흐름’을 만드는 플랫폼이 우리의 목표입니다.",
+        body: "만 3–7세부터 시작해 점차 13세까지 확장합니다. 단편적 학습 앱이 아니라, 아이의 관심사와 표현이 시간 위에 쌓이는 ‘아이만의 성장 흐름’을 만드는 플랫폼이 우리의 목표입니다.",
       },
       {
         icon: Users,
@@ -67,7 +67,7 @@ const COPY = {
       {
         icon: Compass,
         title: "Where we're going",
-        body: "We start with kids 5–9 and gradually extend up to age 13. The goal isn't to be one more learning app — it's to become the platform where each child's interests and expressions accumulate over time into their own arc of growth.",
+        body: "We start with kids aged 3–7 and gradually extend up to age 13. The goal isn't to be one more learning app — it's to become the platform where each child's interests and expressions accumulate over time into their own arc of growth.",
       },
       {
         icon: Users,
@@ -97,13 +97,13 @@ export default function AboutPage() {
       ? {
           title: "About · 몽글키즈를 만드는 Arcawave 이야기 | 창의교육 · AI교육 · 에듀테크",
           description:
-            "Arcawave가 만드는 몽글키즈는 5–9세 아이를 위한 AI 창의 성장 동반자입니다. 우리가 왜 만들었는지, 무엇을 믿는지, 어디로 가는지에 대한 이야기.",
+            "Arcawave가 만드는 몽글키즈는 만 3–7세 아이를 위한 AI 창의 성장 동반자입니다. 우리가 왜 만들었는지, 무엇을 믿는지, 어디로 가는지에 대한 이야기.",
         }
       : {
           title:
             "About · The Story of MongleKids by Arcawave | Creative Learning · AI Education · EdTech",
           description:
-            "MongleKids by Arcawave is an AI creative growth companion for kids 5–9. Our story — why we built it, what we believe, and where we're going.",
+            "MongleKids by Arcawave is an AI creative growth companion for kids aged 3–7. Our story — why we built it, what we believe, and where we're going.",
         };
 
   return (

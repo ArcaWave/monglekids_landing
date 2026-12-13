@@ -132,7 +132,8 @@ export default function TermsPage() {
               "일부 학습 활동(색 찾기, 손 동작 인식, 음성 입력 등)은 기기의 카메라 · 마이크를 사용합니다.",
               "카메라 · 마이크 권한을 허용하지 않아도 해당 활동은 대체 방식으로 진행할 수 있으며, 서비스의 기본 이용에는 지장이 없습니다.",
               <>
-                카메라 영상 · 음성 원본은 기기 내에서만 처리되고 서버에 저장되지 않습니다.
+                카메라 영상 원본은 기기 내에서만 처리되고, 음성은 기기 내 인식을 우선 사용하며(불가 시
+                OS 음성 인식), 두 원본 모두 회사 서버에 저장되지 않습니다.
                 자세한 내용은 <PrivacyLink>개인정보처리방침</PrivacyLink>을 참조하세요.
               </>,
             ]}
@@ -284,8 +285,9 @@ export default function TermsPage() {
               "Some activities (color finding, hand-gesture recognition, voice input) use the device camera and microphone.",
               "If you do not grant camera/microphone permission, those activities can proceed by alternative means, and basic use of the Service is unaffected.",
               <>
-                Raw camera video and voice are processed on device and are not stored on our
-                servers. See the <PrivacyLink>Privacy Policy</PrivacyLink> for details.
+                Raw camera video is processed on device only; voice uses on-device recognition
+                whenever available (otherwise the OS speech recognition service). Neither is stored
+                on our servers. See the <PrivacyLink>Privacy Policy</PrivacyLink> for details.
               </>,
             ]}
           />
