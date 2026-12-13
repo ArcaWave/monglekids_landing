@@ -1,5 +1,5 @@
 ---
-title: Beta Preview — Building Bridges with Moongi
+title: Beta Preview — Building Bridges with Moong
 date: 2026-06-10
 tag: Product news
 excerpt: A first look at our beta mission "Elephant Bridge" — 12 minutes where the child speaks, chooses, builds, and explains.
@@ -9,7 +9,7 @@ Today we're sharing the mission our beta families loved most: **"Elephant Bridge
 
 ## What happens in 12 minutes
 
-1. **It starts with Moongi's question** — "An elephant needs to cross the river. What should we do?"
+1. **It starts with Moong's question** — "An elephant needs to cross the river. What should we do?"
 2. **Choosing materials** — the child picks wood, stone, or rope with hand gestures
 3. **Building the bridge** — the on-screen bridge takes shape from the child's choices
 4. **The balance game** — while the elephant crosses, the child keeps balance with left/right controls

@@ -153,9 +153,9 @@ const en: typeof ko = {
   hero: {
     eyebrow: "Creative play app for ages 5–9 · Out now",
     titlePre: "The stories your child makes,",
-    titleHighlight: "Moongi remembers.",
+    titleHighlight: "Moong remembers.",
     titlePost: "",
-    sub: "A play app for ages 5–9. Kids talk, draw, and build things with their AI friend, Moongi.",
+    sub: "A play app for ages 5–9. Kids talk, draw, and build things with their AI friend, Moong.",
     ctaSecondary: "See how it plays",
     socialStrong: "1,200+ parents",
     socialRest: " waited for launch",
@@ -185,7 +185,7 @@ const en: typeof ko = {
     titlePre: "It all starts with ",
     titleHighlight: "a question.",
     sub: "Your child answers, and the play grows from there.",
-    aiName: "Moongi",
+    aiName: "Moong",
     childName: "Your child",
     memoryTag: "From last week",
     bubbles: [
@@ -195,7 +195,7 @@ const en: typeof ko = {
       { who: "child", text: "KA-BOOM!" },
       { who: "ai", text: "Want to bring the Cloud Cat you made last week?", memory: true },
     ],
-    clips: ["Continuing an elephant story", "Moongi waits for your child's answer", "Balancing an elephant on the bridge"],
+    clips: ["Continuing an elephant story", "Moong waits for your child's answer", "Balancing an elephant on the bridge"],
     badgeFamily: "Beta family",
     badgeApp: "Real app",
     privacy: "We only use footage that doesn't show children's faces.",
@@ -228,7 +228,7 @@ const en: typeof ko = {
     title: "Questions parents ask",
     items: [
       { q: "What ages is it for?", a: "It's built for ages 5–9. If your child can answer out loud, they'll have plenty of fun." },
-      { q: "How is it different from an AI tutor?", a: "Moongi doesn't hand out answers. It asks “What do you think?”, remembers what your child said, and brings it back in the next play." },
+      { q: "How is it different from an AI tutor?", a: "Moong doesn't hand out answers. It asks “What do you think?”, remembers what your child said, and brings it back in the next play." },
       { q: "How do I see my child growing?", a: "In the parent report: what they said today, what they played, and how six core skills are changing, all on one screen." },
       { q: "Won't this add to screen time?", a: "It does use a screen. But play only moves forward when your child talks and moves, so there's very little sitting and watching." },
       { q: "Do we have to turn on the camera and mic?", a: "No. Every activity has another way to play without them. And when they're on, raw video and audio are never stored on our servers." },
@@ -236,10 +236,10 @@ const en: typeof ko = {
   },
   finalCta: {
     titlePre: "Tonight, let your child\n",
-    titleHighlight: "play with Moongi.",
+    titleHighlight: "play with Moong.",
   },
   footer: {
-    tagline: "Play time with Moongi, your child's AI friend.",
+    tagline: "Play time with Moong, your child's AI friend.",
     nav: {
       about: "About",
       experience: "Experience",

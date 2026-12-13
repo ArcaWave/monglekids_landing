@@ -51,11 +51,11 @@ function Badge({
 }
 
 export default function StoreBadges({ className = "" }: { className?: string }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   return (
     <div className={`flex flex-wrap items-center gap-3 ${className}`}>
       <Badge
-        href={SITE.stores.appStore}
+        href={SITE.stores.appStore[lang]}
         small={t.hero.appStoreSmall}
         big="App Store"
         icon={<AppleLogo />}

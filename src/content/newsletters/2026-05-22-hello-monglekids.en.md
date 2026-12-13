@@ -9,7 +9,7 @@ Hello! We're the MongleKids team, and we're genuinely excited to send our very f
 
 ## Why MongleKids?
 
-AI already knows every answer. So we chose the opposite direction: **not an AI that hands out answers, but an AI friend that asks good questions.** When a child asks "why?", Moongi asks back — "what do *you* think?"
+AI already knows every answer. So we chose the opposite direction: **not an AI that hands out answers, but an AI friend that asks good questions.** When a child asks "why?", Moong asks back — "what do *you* think?"
 
 MongleKids is a creative-convergence learning service where children aged 4–9 learn through play by talking with AI characters. Building bridges, hunting colors, inventing stories — creativity, thinking, and expression grow along the way.
 
@@ -23,7 +23,7 @@ We won't email often. But when we do, it will be worth opening.
 
 ## Where we are today
 
-We're polishing the first missions together with our beta families. Every time a child shouts "let's build the elephant bridge!" at Moongi, we remember exactly why we started.
+We're polishing the first missions together with our beta families. Every time a child shouts "let's build the elephant bridge!" at Moong, we remember exactly why we started.
 
 See you in the next issue. 🎈
 

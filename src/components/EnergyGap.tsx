@@ -9,7 +9,7 @@ import { useLang } from "../i18n/LanguageContext";
  * Two batteries say the state at a glance; the chart underneath shows
  * the whole evening: the space between the lines is the gap, it widens
  * at dinner time, and closes once the child falls asleep. Inside the
- * MongleKids moments the gap turns yellow and Moongi pops in.
+ * MongleKids moments the gap turns yellow and Moong pops in.
  *
  * The SVG is drawn at the container's real pixel width (not a scaled
  * viewBox), so labels stay readable on phones.
@@ -111,7 +111,7 @@ type Moment = {
   from: number;
   to: number;
   emoji: string;
-  /** who Moongi is with during this moment */
+  /** who Moong is with during this moment */
   with: "child" | "parent";
   ko: { label: string; bubble: string; line: string };
   en: { label: string; bubble: string; line: string };
@@ -121,7 +121,7 @@ const MOMENTS: Moment[] = [
   {
     from: 18, to: 19, emoji: "🍳", with: "child",
     ko: { label: "저녁 준비할 때", bubble: "같이 놀자!", line: "뭉이가 아이와 놀아줘요" },
-    en: { label: "While you cook", bubble: "Let's play!", line: "Moongi plays with your child" },
+    en: { label: "While you cook", bubble: "Let's play!", line: "Moong plays with your child" },
   },
   {
     from: 20, to: 21, emoji: "🌙", with: "child",
@@ -165,7 +165,7 @@ const COPY = {
     eyebrow: "6 PM",
     titlePre: "You're running on empty. ",
     titleHighlight: "They want to keep playing.",
-    description: "Ever put on a video just to get dinner done? Let Moongi take that half hour.",
+    description: "Ever put on a video just to get dinner done? Let Moong take that half hour.",
     parent: "Parent",
     child: "Child",
     parentLine: "Parent energy",
@@ -335,11 +335,11 @@ export default function EnergyGap() {
   const timeW = lang === "ko" ? 22 + timeText.length * 11 : 20 + timeText.length * 8;
   const timeX = Math.min(Math.max(nowX, PAD_L + timeW / 2), W - PAD_R - timeW / 2);
 
-  // gap label sits in the gap early in the evening, clear of Moongi at rest
+  // gap label sits in the gap early in the evening, clear of Moong at rest
   const labelH = 17.1;
   const labelY = (yOf(childAt(labelH)) + yOf(parentAt(labelH))) / 2;
 
-  // Moongi + bubble
+  // Moong + bubble
   const mSize = narrow ? 40 : 48;
   const mX = Math.min(Math.max(nowX, PAD_L + mSize / 2), W - PAD_R - mSize / 2);
   const mY = moment?.with === "parent" ? pY - mSize - 6 : (cY + pY) / 2 - mSize / 2;
@@ -495,7 +495,7 @@ export default function EnergyGap() {
               <circle cx={nowX} cy={cY} r={7} fill={CHILD_C} stroke="#fff" strokeWidth={3} />
               <circle cx={nowX} cy={pY} r={7} fill={PARENT_C} stroke="#fff" strokeWidth={3} />
 
-              {/* Moongi shows up in the MongleKids moments */}
+              {/* Moong shows up in the MongleKids moments */}
               {moment && (
                 <g>
                   <image href="/brand/moongi.png" x={mX - mSize / 2} y={mY} width={mSize} height={mSize} />

@@ -4,8 +4,8 @@ import Cloud from "./Cloud";
 import { useLang } from "../i18n/LanguageContext";
 
 /**
- * Play — how a session with Moongi actually goes. One real conversation
- * (ending on Moongi recalling last week's creation) next to real footage,
+ * Play — how a session with Moong actually goes. One real conversation
+ * (ending on Moong recalling last week's creation) next to real footage,
  * so the section shows the product instead of describing it.
  */
 

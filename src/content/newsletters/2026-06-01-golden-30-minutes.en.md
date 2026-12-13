@@ -21,7 +21,7 @@ If your child says "just make it really big!", ask one step more: "How big? Big 
 
 ## How MongleKids builds this in
 
-Moongi always asks one step further after every answer. Even on evenings when parents are running on empty, the golden window doesn't just slip away — that's the standard we design every mission against.
+Moong always asks one step further after every answer. Even on evenings when parents are running on empty, the golden window doesn't just slip away — that's the standard we design every mission against.
 
 Try just one of the three tonight. Your child's answer will run longer than you expect. 🎈
 
