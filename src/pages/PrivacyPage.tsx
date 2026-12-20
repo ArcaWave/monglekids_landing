@@ -8,8 +8,8 @@ import { SITE } from "../seo/site";
 
 const EFFECTIVE_DATE_KO = "2026년 6월 13일";
 const EFFECTIVE_DATE_EN = "June 13, 2026";
-const LAST_UPDATED_KO = "2026년 12월 13일";
-const LAST_UPDATED_EN = "December 13, 2026";
+const LAST_UPDATED_KO = "2026년 12월 20일";
+const LAST_UPDATED_EN = "December 20, 2026";
 const ADDRESS_KO = "서울특별시 성북구 보문로29가길 48";
 const ADDRESS_EN = "48 Bomun-ro 29ga-gil, Seongbuk-gu, Seoul, Republic of Korea";
 const BIZ_NO = SITE.operator.bizRegNo;
@@ -279,7 +279,8 @@ export default function PrivacyPage() {
           <P>
             서비스 안정성과 오류 개선을 위해 기기 종류, 운영체제(OS), 앱 버전, 언어, 크래시·성능
             정보 등 진단 정보가 처리될 수 있습니다. 크래시·오류 진단에는 Sentry를 사용하며,
-            개인식별정보가 포함되지 않도록 설정합니다.
+            개인식별정보가 포함되지 않도록 설정합니다. 보호자가 앱 알림을 켠 경우에 한해, 알림을
+            보내기 위한 기기 알림 토큰이 처리됩니다(끄거나 로그아웃하면 삭제).
           </P>
 
           <H4>2.7 회사가 수집하지 않는 정보</H4>
@@ -358,6 +359,8 @@ export default function PrivacyPage() {
               "Resend — 이메일 발송 (보호자 이메일 주소, 메일 본문의 아이 닉네임 · 리포트 링크)",
               "Sentry — 오류 · 크래시 진단 (개인식별정보 미포함 설정)",
               "Apple / Google / Kakao — 소셜 로그인",
+              "Expo · Apple · Google — 앱 알림 전송 (보호자가 앱 알림을 켠 경우에 한함 · 기기 알림 토큰)",
+              "RevenueCat — 구매 · 구독 상태 확인 (계정 식별자 · 결제 카드 정보 미포함)",
               "OS 제공사(Apple · Google) — 음성 인식 (기기 내 인식을 쓸 수 없을 때)",
               "네오사피엔스(Typecast) — 음성 합성: 캐릭터의 이름 인사 (아이 닉네임 글자, 닉네임과 다르게 들렸을 때 아이가 말한 이름 글자 — 음성 · 계정 · 기기 정보 미포함)",
               "(향후) 제3자 AI 처리자 — 상호작용 AI 기능 (데이터 처리계약 체결, 모델 학습 미사용)",
@@ -491,8 +494,14 @@ export default function PrivacyPage() {
               </>,
               <>
                 <strong>미국</strong>: 13세 미만 아동에 대해 COPPA(아동 온라인 프라이버시
-                보호법)를 준수합니다. (제9항 참조) 캘리포니아 거주자의 권리는 제11항을
-                참조하세요.
+                보호법)를 준수합니다. 운영자는 아르카웨이브이며 연락처는 제14항에 있습니다.
+                아이의 이용과 관련해 처리하는 정보는 제2항, 이용 목적은 제3항, 처리를 맡은
+                업체와 그 목적은 제5항에 있습니다. 서비스에는 채팅 · 게시 · 공개 프로필 기능이
+                없어 아이가 개인정보를 공개할 수 없습니다. 계정 식별자 · 기기 알림 토큰 같은
+                식별자는 서비스 운영(로그인, 진행 저장, 보호자가 켠 알림 전송, 오류 수정)에만
+                쓰고 광고에는 쓰지 않습니다. 보호자는 언제든지 자녀 정보를 열람 · 삭제하고 추가
+                수집 · 이용을 거부할 수 있습니다. (제9항 참조) 캘리포니아 거주자의 권리는
+                제11항을 참조하세요.
               </>,
               <>
                 <strong>유럽경제지역(EEA) · 영국</strong>: 현재 서비스는 해당 지역에 제공되지
@@ -620,7 +629,9 @@ export default function PrivacyPage() {
           <P>
             To maintain stability and fix errors, we may process device type, OS, app version,
             language, and crash/performance information. Crash and error diagnostics use Sentry,
-            configured to exclude personally identifiable information.
+            configured to exclude personally identifiable information. Only when a guardian turns
+            on app notifications, we process a device notification token to deliver them (deleted
+            when notifications are turned off or the guardian signs out).
           </P>
 
           <H4>2.7 Information We Do Not Collect</H4>
@@ -702,6 +713,8 @@ export default function PrivacyPage() {
               "Resend — email delivery (guardian email address; child nickname and report link in the email body)",
               "Sentry — error and crash diagnostics (configured without personally identifiable information)",
               "Apple / Google / Kakao — social login",
+              "Expo, Apple, Google — delivery of app notifications (only when a guardian turns notifications on; device notification token)",
+              "RevenueCat — checking purchase and subscription status (account identifier; no payment card details)",
               "OS providers (Apple, Google) — speech recognition (when on-device recognition is unavailable)",
               "Neosapience (Typecast) — speech synthesis for the character’s name greeting (the child’s nickname text and, only when it was heard differently from the nickname, the name text the child said — no voice, account, or device information)",
               "(Future) third-party AI processors — interactive AI features (under a DPA, no model training)",
@@ -846,8 +859,17 @@ export default function PrivacyPage() {
               </>,
               <>
                 <strong>United States</strong>: We comply with COPPA (the Children’s Online
-                Privacy Protection Act) for children under 13. (See Section 9.) For California
-                residents, see Section 11.
+                Privacy Protection Act) for children under 13. The operator is Arcawave (contact
+                details in Section 14). What we collect in connection with a child’s use is
+                listed in Section 2, how we use it in Section 3, and the service providers that
+                process it for us, and why, in Section 5. The service has no chat, posting, or
+                public profile features, so a child cannot make personal information publicly
+                available. Identifiers such as the account identifier and the device
+                notification token are used only to run the service (signing in, saving
+                progress, delivering notifications a guardian turned on, and fixing errors) and
+                never for advertising. A parent can review the child’s information, have it
+                deleted, and refuse further collection or use at any time. (See Section 9.) For
+                California residents, see Section 11.
               </>,
               <>
                 <strong>European Economic Area (EEA) &amp; United Kingdom</strong>: The service

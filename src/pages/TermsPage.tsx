@@ -107,7 +107,7 @@ export default function TermsPage() {
                 하에 서비스를 이용하며, 계정 개설 · 동의 · 설정의 주체는 보호자(법정대리인)
                 입니다.
               </>,
-              "만 14세 미만 아동의 개인정보는 「개인정보 보호법」에 따라 법정대리인의 동의 하에 처리됩니다. (자세한 내용은 개인정보처리방침 참조)",
+              "아동의 개인정보는 법정대리인(부모 등 보호자)의 동의 하에 처리됩니다 — 대한민국 「개인정보 보호법」에 따른 만 14세 미만, 미국 COPPA에 따른 13세 미만, 그 밖에 거주 국가의 법이 정한 나이 미만의 아동이 해당합니다. (자세한 내용은 개인정보처리방침 참조)",
               "보호자는 계정 정보(로그인 수단 등)를 안전하게 관리할 책임이 있으며, 계정의 무단 사용을 알게 된 경우 즉시 회사에 알려야 합니다.",
               "결제 · 외부 링크 · 설정 등 보호자 영역 접근에는 보호자 확인(Parental Gate) 절차가 적용됩니다.",
               "타인의 정보 도용, 서비스의 부정 이용, 리버스 엔지니어링, 서비스 운영 방해 행위는 금지됩니다.",
@@ -225,6 +225,7 @@ export default function TermsPage() {
           <UL
             items={[
               "본 약관은 대한민국 법률에 따라 해석되며, 서비스 이용과 관련한 분쟁은 민사소송법에 따른 관할 법원에 제기합니다.",
+              "대한민국 밖에 거주하는 소비자는 거주 국가의 강행 법규가 보장하는 보호를 그대로 받으며, 본 약관은 그 보호를 제한하지 않습니다.",
               "회사와 이용자는 분쟁 발생 시 소 제기 전 상호 협의로 해결하도록 노력합니다.",
               <>
                 본 약관은 한국어와 영어로 제공됩니다.{" "}
@@ -260,7 +261,7 @@ export default function TermsPage() {
                 Service under the guardian’s management and supervision; the guardian (legal
                 representative) is the account holder and consent authority.
               </>,
-              "Personal information of children under 14 is processed with the consent of a legal representative under Korea’s Personal Information Protection Act. (See the Privacy Policy.)",
+              "A child’s personal information is processed with the consent of a parent or legal guardian: for children under 14 under Korea’s Personal Information Protection Act, under 13 under the U.S. COPPA, or under the age that applies where you live. (See the Privacy Policy.)",
               "Guardians are responsible for keeping account credentials secure and must notify the Company promptly of any unauthorized use.",
               "A Parental Gate applies before payments, external links, and settings.",
               "Impersonation, unauthorized use, reverse engineering, and interference with the operation of the Service are prohibited.",
@@ -377,6 +378,7 @@ export default function TermsPage() {
           <UL
             items={[
               "These Terms are governed by the laws of the Republic of Korea, and disputes are subject to the competent court under the Civil Procedure Act.",
+              "If you are a consumer living outside the Republic of Korea, you keep any protections that the mandatory laws of your country of residence give you, and nothing in these Terms limits them.",
               "The parties will endeavor to resolve disputes through mutual consultation before filing suit.",
               <>
                 These Terms are provided in Korean and English.{" "}
