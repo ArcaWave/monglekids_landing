@@ -2,15 +2,14 @@
  * src/components/SendToTablet.tsx — 휴대폰에서 본 방문자를 태블릿으로 건너가게 하는 카드
  *
  * 광고는 대부분 휴대폰(인스타그램 등)에서 보는데 앱은 태블릿용이다(iOS 는 아이패드 전용 — 아이폰에서는 못 깐다).
- * 그래서 휴대폰에서는 스토어 단추 대신 설치 주소(/get)를 태블릿으로 넘기게 한다(2026-12-20 Josh):
- *   · 공유 — 기기의 공유 창(에어드롭 · 카카오톡 나에게 · 메시지 · 메일). 공유 창이 없는 브라우저에서는 숨긴다
- *   · 링크 복사
- *   · QR — 태블릿 카메라로 휴대폰 화면을 찍는다
- *   · 그래도 안 되면 스토어에서 이름으로 검색
+ * 그래서 휴대폰에서는 스토어 단추 대신 이 카드를 보여 준다(2026-12-20 Josh):
+ *   · 가장 크게 — "태블릿에서 '몽글키즈'를 검색하세요". 광고를 본 사람은 대개 그 자리에서 깔지 않고,
+ *     알게 된 뒤 집에서 태블릿으로 직접 찾아 깐다(Josh "냉정하게 이렇게까지는 안 할 것 같고 … 집에서 따로 검색해서")
+ *   · 작게 — 지금 바로 넘기고 싶은 사람용: QR(태블릿 카메라로 찍기) · 공유 창(없는 브라우저에서는 숨김) · 링크 복사
  * 아무것도 서버로 보내지 않는다(이메일 · 전화번호를 받지 않는다). 주소에는 광고의 캠페인 이름만 이어 붙는다(src/lib/storeLinks.ts).
  */
 import { useEffect, useState } from "react";
-import { Check, Copy, Share2 } from "lucide-react";
+import { Check, Copy, Search, Share2 } from "lucide-react";
 import { QRCodeSVG } from "qrcode.react";
 import { useLang } from "../i18n/LanguageContext";
 import { SITE } from "../seo/site";
@@ -94,37 +93,53 @@ export default function SendToTablet({
     <div
       className={`w-full max-w-md rounded-3xl bg-white/90 p-5 text-left ring-1 ring-grape-100 clay-shadow-sm ${className}`}
     >
-      <p className="font-display text-[17px] font-bold leading-snug text-ink-900">{g.title}</p>
-      <p className="mt-1.5 text-[14px] leading-[1.6] text-ink-600">{g.sub}</p>
-
-      <div className="mt-4 flex flex-wrap gap-2.5">
-        {canShare && (
-          <button
-            type="button"
-            onClick={share}
-            className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-grape-700 px-5 py-3 text-[15px] font-semibold text-white transition hover:bg-grape-800 clay-shadow-sm"
-          >
-            <Share2 className="h-4 w-4" aria-hidden /> {g.share}
-          </button>
-        )}
-        <button
-          type="button"
-          onClick={copy}
-          className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-white px-5 py-3 text-[15px] font-semibold text-ink-800 ring-1 ring-grape-100 transition hover:bg-grape-50"
-        >
-          {copied ? <Check className="h-4 w-4 text-grape-700" aria-hidden /> : <Copy className="h-4 w-4" aria-hidden />}
-          <span aria-live="polite">{copied ? g.copied : g.copy}</span>
-        </button>
+      {/* 가장 크게: 태블릿에서 이름으로 검색 — 광고를 본 사람은 대개 나중에 태블릿에서 직접 찾아 깐다 */}
+      <p className="font-display text-[19px] font-bold leading-snug text-ink-900">{g.title}</p>
+      <div
+        aria-hidden
+        className="mt-3 flex flex-wrap items-center gap-x-2.5 gap-y-1 rounded-2xl bg-cream-50 px-4 py-3.5 ring-1 ring-grape-100"
+      >
+        <Search className="h-5 w-5 flex-none text-ink-400" />
+        <span className="text-[19px] font-bold tracking-tight text-ink-900">{g.searchWord}</span>
+        <span className="ml-auto text-[12.5px] font-medium text-ink-500">{g.searchWhere}</span>
       </div>
+      <p className="mt-3 text-[14px] leading-[1.6] text-ink-600">{g.sub}</p>
 
-      <div className="mt-4 flex items-center gap-3.5">
-        <div className="flex-none rounded-2xl bg-white p-2 ring-1 ring-grape-100">
-          <QRCodeSVG value={url} size={92} title={g.qrAlt} fgColor="#3a2a22" bgColor="#ffffff" />
+      {/* 작게: 지금 바로 태블릿으로 넘기고 싶은 사람용 */}
+      <div className="mt-4 border-t border-grape-100/70 pt-3.5">
+        <p className="text-[13px] font-semibold text-ink-700">{g.sendTitle}</p>
+        <div className="mt-2.5 flex items-center gap-3.5">
+          <div className="flex-none rounded-xl bg-white p-1.5 ring-1 ring-grape-100">
+            <QRCodeSVG value={url} size={84} title={g.qrAlt} fgColor="#3a2a22" bgColor="#ffffff" />
+          </div>
+          <div className="min-w-0">
+            <div className="flex flex-wrap gap-2">
+              {canShare && (
+                <button
+                  type="button"
+                  onClick={share}
+                  className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-full bg-white px-3.5 py-2 text-[13.5px] font-semibold text-ink-800 ring-1 ring-grape-100 transition hover:bg-grape-50"
+                >
+                  <Share2 className="h-3.5 w-3.5" aria-hidden /> {g.share}
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={copy}
+                className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-full bg-white px-3.5 py-2 text-[13.5px] font-semibold text-ink-800 ring-1 ring-grape-100 transition hover:bg-grape-50"
+              >
+                {copied ? (
+                  <Check className="h-3.5 w-3.5 text-grape-700" aria-hidden />
+                ) : (
+                  <Copy className="h-3.5 w-3.5" aria-hidden />
+                )}
+                <span aria-live="polite">{copied ? g.copied : g.copy}</span>
+              </button>
+            </div>
+            <p className="mt-2 text-[12.5px] leading-[1.5] text-ink-500">{g.qr}</p>
+          </div>
         </div>
-        <p className="text-[13.5px] leading-[1.6] text-ink-600">{g.qr}</p>
       </div>
-
-      <p className="mt-3.5 text-[13px] leading-[1.6] text-ink-500">{g.search}</p>
     </div>
   );
 }

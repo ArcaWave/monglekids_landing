@@ -27,6 +27,7 @@ export default function GetPage() {
   const device = useDevice();
   const [store, setStore] = useState<Store | null>(null);
   const sent = useRef(false);
+  const onPhone = device === "iphone" || device === "android-phone";
 
   // 태블릿이면 그 기기의 스토어로 — 한 번만
   useEffect(() => {
@@ -57,12 +58,15 @@ export default function GetPage() {
           className="h-20 w-20 select-none object-contain"
         />
         <h1 className="mt-5 text-[26px] font-bold leading-snug text-ink-900 sm:text-[30px]">{g.pageTitle}</h1>
-        <p className="mt-2 text-[15px] leading-relaxed text-ink-600">{store ? g.redirecting : g.pageSub}</p>
+        {/* 휴대폰에서는 카드가 같은 말을 크게 하므로 한 줄 안내를 겹쳐 쓰지 않는다 */}
+        {!onPhone && (
+          <p className="mt-2 text-[15px] leading-relaxed text-ink-600">{store ? g.redirecting : g.pageSub}</p>
+        )}
 
         <div className="mt-8 flex w-full flex-col items-center gap-6">
           {store ? (
             <StoreBadges place="get" only={store} className="justify-center" />
-          ) : device === "iphone" || device === "android-phone" ? (
+          ) : onPhone ? (
             <>
               <SendToTablet place="get" />
               {device === "android-phone" && (
