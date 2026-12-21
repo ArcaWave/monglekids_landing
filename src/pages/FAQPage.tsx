@@ -79,7 +79,7 @@ const COPY = {
         items: [
           {
             q: "자녀의 개인정보는 어떻게 보호되나요?",
-            a: "광고 표시 없음, 사용자 추적 없음, 광고 식별자 사용 없음, 제3자 분석 도구 없음. 카메라 영상과 사진은 저장하지 않고 기기 내에서만 처리합니다. 자세한 내용은 개인정보처리방침 페이지를 참고해주세요.",
+            a: "앱에는 광고 표시 없음, 사용자 추적 없음, 광고 식별자 사용 없음, 제3자 분석 도구 없음. 카메라 영상과 사진은 저장하지 않고 기기 내에서만 처리합니다. 자세한 내용은 개인정보처리방침 페이지를 참고해주세요.",
           },
           {
             q: "데이터는 어디에 저장되나요?",
@@ -175,7 +175,7 @@ const COPY = {
         items: [
           {
             q: "How is my child's information protected?",
-            a: "No ads, no user tracking, no advertising identifiers, no third-party analytics. Camera video and photos are processed on device and not stored. See the privacy policy page for full detail.",
+            a: "In the app: no ads, no user tracking, no advertising identifiers, no third-party analytics. Camera video and photos are processed on device and not stored. See the privacy policy page for full detail.",
           },
           {
             q: "Where is data stored?",

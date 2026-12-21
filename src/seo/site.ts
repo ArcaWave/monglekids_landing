@@ -29,6 +29,20 @@ export const SITE = {
       en: "https://apps.apple.com/kr/app/%EB%AA%BD%EA%B8%80%ED%82%A4%EC%A6%88/id6767938840?l=en-GB",
     },
     googlePlay: "https://play.google.com/store/apps/details?id=com.uauo.artvillage",
+    /**
+     * App Store Connect 캠페인 링크의 pt 값(개발자 계정마다 하나 — 분석 › 캠페인 링크 만들기에서 보인다).
+     * 넣으면 광고의 캠페인 이름이 App Store 주소에 붙어 캠페인별 설치 수가 나온다(src/lib/storeLinks.ts). 비어 있으면 안 붙인다.
+     */
+    appStoreProviderToken: "",
+  },
+
+  /**
+   * 광고 성과 측정 (src/lib/metaPixel.ts — 처리방침 5.1). 픽셀 ID 는 공개 값이다.
+   * 비어 있으면 Meta 스크립트를 싣지 않는다.
+   */
+  ads: {
+    // Meta 비즈니스 포트폴리오(Arcawave)의 데이터 세트 '몽글키즈 랜딩' — 2026-12-20 Josh 가 만듦
+    metaPixelId: "1807225810340650",
   },
 
   /** Operating company. Used in Organization schema + footer / privacy. */

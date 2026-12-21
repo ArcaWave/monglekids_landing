@@ -1,5 +1,7 @@
 import { SITE } from "../seo/site";
 import { useLang } from "../i18n/LanguageContext";
+import { trackStoreClick, type Store } from "../lib/metaPixel";
+import { appStoreUrl, playStoreUrl } from "../lib/storeLinks";
 
 function AppleLogo() {
   return (
@@ -26,12 +28,14 @@ function Badge({
   big,
   icon,
   label,
+  onClick,
 }: {
   href: string;
   small: string;
   big: string;
   icon: React.ReactNode;
   label: string;
+  onClick: (e: React.MouseEvent<HTMLAnchorElement>) => void;
 }) {
   return (
     <a
@@ -39,6 +43,7 @@ function Badge({
       target="_blank"
       rel="noopener noreferrer"
       aria-label={label}
+      onClick={onClick}
       className="inline-flex h-[52px] items-center gap-2.5 rounded-[14px] bg-ink-900 px-4 text-white ring-1 ring-black/10 transition hover:-translate-y-0.5 hover:bg-black clay-shadow-sm"
     >
       {icon}
@@ -50,24 +55,49 @@ function Badge({
   );
 }
 
-export default function StoreBadges({ className = "" }: { className?: string }) {
+/**
+ * place: 단추가 놓인 곳 — 광고 성과 측정이 어느 단추를 눌렀는지 가르는 이름 (src/lib/metaPixel.ts)
+ * only: 한 스토어만 (기기에 맞춰 — src/components/GetApp.tsx)
+ * 주소는 누르는 순간에 캠페인 이름을 이어 붙인다(src/lib/storeLinks.ts) — 미리 만든 화면의 주소와 어긋나지 않게.
+ */
+export default function StoreBadges({
+  className = "",
+  place = "page",
+  only,
+}: {
+  className?: string;
+  place?: string;
+  only?: Store;
+}) {
   const { t, lang } = useLang();
   return (
     <div className={`flex flex-wrap items-center gap-3 ${className}`}>
-      <Badge
-        href={SITE.stores.appStore[lang]}
-        small={t.hero.appStoreSmall}
-        big="App Store"
-        icon={<AppleLogo />}
-        label="App Store에서 몽글키즈 다운로드 / Download MongleKids on the App Store"
-      />
-      <Badge
-        href={SITE.stores.googlePlay}
-        small={t.hero.playStoreSmall}
-        big="Google Play"
-        icon={<PlayLogo />}
-        label="Google Play에서 몽글키즈 다운로드 / Get MongleKids on Google Play"
-      />
+      {only !== "googleplay" && (
+        <Badge
+          href={SITE.stores.appStore[lang]}
+          small={t.hero.appStoreSmall}
+          big="App Store"
+          icon={<AppleLogo />}
+          label="App Store에서 몽글키즈 다운로드 / Download MongleKids on the App Store"
+          onClick={(e) => {
+            e.currentTarget.href = appStoreUrl(lang);
+            trackStoreClick("appstore", place);
+          }}
+        />
+      )}
+      {only !== "appstore" && (
+        <Badge
+          href={SITE.stores.googlePlay}
+          small={t.hero.playStoreSmall}
+          big="Google Play"
+          icon={<PlayLogo />}
+          label="Google Play에서 몽글키즈 다운로드 / Get MongleKids on Google Play"
+          onClick={(e) => {
+            e.currentTarget.href = playStoreUrl();
+            trackStoreClick("googleplay", place);
+          }}
+        />
+      )}
     </div>
   );
 }

@@ -3,6 +3,7 @@ import { Outlet, useLocation, useNavigate } from "react-router-dom";
 import { LanguageProvider } from "../i18n/LanguageContext";
 import { HEADER_OFFSET } from "../lib/useScrollToSection";
 import { looksLikeAuthReturn } from "../lib/authReturn";
+import { trackPageView } from "../lib/metaPixel";
 
 /**
  * Root layout. Wraps every page with the language context.
@@ -18,9 +19,24 @@ export default function RootLayout() {
     <LanguageProvider>
       <AuthReturnRedirect />
       <ScrollManager />
+      <AdMeasure />
       <Outlet />
     </LanguageProvider>
   );
+}
+
+/**
+ * 광고 성과 측정 — 주소가 바뀔 때마다 페이지 조회를 알린다. 재는 페이지인지 · 켜도 되는 방문자인지는
+ * src/lib/metaPixel.ts 가 가른다(# 만 바뀐 것은 새 조회가 아니다).
+ */
+function AdMeasure() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    trackPageView();
+  }, [pathname]);
+
+  return null;
 }
 
 /**

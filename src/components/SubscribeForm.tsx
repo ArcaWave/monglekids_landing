@@ -11,6 +11,7 @@ import {
 import Cloud from "./Cloud";
 import { useLang } from "../i18n/LanguageContext";
 import { submitSubscription } from "../lib/subscribe";
+import { trackNewsletterSignup } from "../lib/metaPixel";
 
 /**
  * Newsletter subscribe form — email + consent up front, everything else
@@ -164,6 +165,7 @@ export default function SubscribeForm({ bare = false }: { bare?: boolean } = {})
       return;
     }
     setSubmitted(true);
+    trackNewsletterSignup();
   };
 
   if (submitted) {

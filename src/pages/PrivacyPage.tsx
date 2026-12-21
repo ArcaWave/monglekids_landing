@@ -1,5 +1,7 @@
+import { useSyncExternalStore } from "react";
 import { ArrowLeft, Mail, Globe } from "lucide-react";
 import { Link } from "react-router-dom";
+import { adMeasureOff, setAdMeasureOff, subscribeAdMeasure } from "../lib/metaPixel";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import SEO from "../components/SEO";
@@ -167,19 +169,31 @@ export default function PrivacyPage() {
           <P>
             보호자 계정(이메일·소셜 로그인)과 아이 프로필(닉네임, 출생연도, 선택 시 성별),
             그리고 학습 활동 기록·보호자 리포트 데이터는 서비스 제공을 위해 서버에 저장될 수
-            있습니다. 몽글키즈는 광고를 보여주지 않고, 광고 목적의 추적을 하지 않으며, 개인정보를
+            있습니다. 몽글키즈 앱은 광고를 보여주지 않고, 광고 목적의 추적을 하지 않으며, 개인정보를
             판매하지 않습니다. 다만 서비스·AI 품질 개선을 위해 비식별·집계 데이터와 오류 진단
             정보(Sentry)를 이용할 수 있습니다.
+          </P>
+          <P>
+            보호자를 위한 안내 웹사이트(www.monglekids.com)에서는 회사가 낸 광고의 성과를 재기 위해
+            Meta의 측정 도구(Meta 픽셀)를 씁니다. 이 도구는 앱에는 들어 있지 않고, 아이의 정보나 앱
+            이용 기록을 보내지 않으며, 방문자가 직접 끌 수 있습니다. (자세한 내용과 끄는 방법은 아래
+            한국어 방침 5.1 참조)
           </P>
 
           <H3>English Summary</H3>
           <P>
             Monglekids is a creative-convergence (STEAM) education service for children aged 3 to
-            7. We do not show ads, do not track users for advertising, do not use advertising
-            identifiers, and do not sell personal information. Raw camera video, photos, and voice
-            recordings are processed on device whenever possible and are not stored. We may use
-            de-identified, aggregate data and crash-diagnostic information (Sentry) to improve our
-            service and AI quality.
+            7. The Monglekids app does not show ads, does not track users for advertising, and
+            does not use advertising identifiers, and we do not sell personal information. Raw
+            camera video, photos, and voice recordings are processed on device whenever possible
+            and are not stored. We may use de-identified, aggregate data and crash-diagnostic
+            information (Sentry) to improve our service and AI quality.
+          </P>
+          <P>
+            Our information website for parents (www.monglekids.com) uses an ad-measurement tool
+            from Meta (Meta Pixel) to see how our own ads perform. The tool is not in the app, sends
+            no information about children or app use, and visitors can turn it off — see Section
+            5.1 of the English policy below.
           </P>
         </Section>
 
@@ -372,6 +386,33 @@ export default function PrivacyPage() {
             관계 법령에 따라 정보를 공개할 수 있습니다.
           </P>
 
+          <H4>5.1 보호자용 웹사이트의 광고 성과 측정 (Meta 픽셀)</H4>
+          <P>
+            보호자를 위한 안내 웹사이트(www.monglekids.com)는 회사가 낸 광고가 얼마나 도움이
+            되었는지 알기 위해 Meta Platforms, Inc.의 측정 도구(Meta 픽셀)를 사용합니다.{" "}
+            <strong>
+              몽글키즈 앱에는 이 도구가 들어 있지 않으며, 아이의 정보와 앱 이용 기록은 Meta에 보내지
+              않습니다.
+            </strong>{" "}
+            웹사이트는 보호자를 위한 것으로 어린이를 대상으로 하지 않습니다.
+          </P>
+          <UL
+            items={[
+              "동작하는 곳: 웹사이트의 소개 페이지(첫 화면 · 소개 · 교육 방식 · 자주 묻는 질문 · 소식 · 설치 안내). 가입 확인 · 수신 거부 · 계정 삭제 · 학부모 리포트 · 본 방침 · 이용약관 페이지에서는 동작하지 않습니다.",
+              "Meta가 받는 정보: 방문한 페이지 주소와 시각, 스토어 단추를 누른 사실, 설치 링크를 태블릿으로 보내려고 공유 · 복사한 사실, 소식지 구독을 마친 사실, IP 주소, 브라우저 · 기기 정보, Meta가 방문자의 브라우저에 저장하는 쿠키 식별자(_fbp, _fbc). 이메일 주소 등 방문자가 입력한 내용은 보내지 않습니다.",
+              "수집 방법: 방문자가 위 페이지를 열거나 단추를 누를 때 방문자의 브라우저에서 Meta로 자동 전송됩니다.",
+              "이용 목적: 회사는 광고를 보고 온 방문과 스토어 이동 수를 집계하는 데 씁니다. Meta는 받은 정보를 자사 정책에 따라 광고 측정과 맞춤형 광고에 이용할 수 있습니다.",
+              "보유 기간: 쿠키는 방문자의 브라우저에 약 90일 동안 저장되며, Meta는 받은 정보를 자사 약관에 따라 최대 2년 보관합니다. 정보는 미국 등 Meta의 국외 서버에서 처리됩니다.",
+              "동작 조건: 기기 시간대가 한국인 경우에만 동작하며, 브라우저가 추적 거부 신호(Do Not Track · Global Privacy Control)를 보내면 동작하지 않습니다.",
+            ]}
+          />
+          <P>
+            거부 방법: 아래 단추로 이 브라우저에서 측정을 끌 수 있습니다(끄면 위 쿠키도 지웁니다).
+            브라우저 설정에서 쿠키를 차단하거나 추적 거부 신호를 켜도 되고, Meta 계정의 광고
+            설정(https://www.facebook.com/adpreferences)에서 광고에 쓰이는 정보를 조정할 수 있습니다.
+          </P>
+          <AdMeasureSwitch lang="ko" />
+
           <H3>6. 음성 처리</H3>
           <P>
             음성 입력은 기기 운영체제의 음성 인식을 사용합니다. 기기가 온디바이스 인식을 지원하면
@@ -481,6 +522,8 @@ export default function PrivacyPage() {
             캘리포니아 거주자는 개인정보 열람 · 삭제 및 “판매/공유 거부(opt-out)” 권리를
             가집니다. 서비스는 개인정보를 <strong>판매하거나 타겟 광고 목적으로 공유하지
             않으며</strong>, 16세 미만 아동 · 청소년의 개인정보 역시 판매 · 공유하지 않습니다.
+            웹사이트의 광고 성과 측정 도구(5.1)는 기기 시간대가 한국인 방문자에게만 동작하며,
+            브라우저의 Global Privacy Control 신호를 받으면 동작하지 않습니다.
             권리 행사 요청은 <MailLink /> 로 보내주시기 바랍니다.
           </P>
 
@@ -726,6 +769,34 @@ export default function PrivacyPage() {
             service or our users.
           </P>
 
+          <H4>5.1 Ad measurement on our website for parents (Meta Pixel)</H4>
+          <P>
+            Our information website for parents (www.monglekids.com) uses a measurement tool from
+            Meta Platforms, Inc. (Meta Pixel) to learn how our own ads perform.{" "}
+            <strong>
+              The tool is not in the Monglekids app, and we do not send children’s information or
+              app activity to Meta.
+            </strong>{" "}
+            The website is for parents and is not directed to children.
+          </P>
+          <UL
+            items={[
+              "Where it runs: the website’s introduction pages (home, about, method, FAQ, news, install guide). It does not run on the sign-up confirmation, unsubscribe, account deletion, parent report, privacy policy, or terms pages.",
+              "What Meta receives: the address and time of the page visited, the fact that a store button was pressed, that the install link was shared or copied to send to a tablet, or that a newsletter sign-up was completed, IP address, browser and device information, and the cookie identifiers Meta stores in the visitor’s browser (_fbp, _fbc). We do not send email addresses or anything else a visitor types.",
+              "How it is collected: sent automatically from the visitor’s browser to Meta when one of those pages is opened or a button is pressed.",
+              "Purpose: we use it to count the visits and store clicks that came from our ads. Meta may use the information it receives for ad measurement and personalized advertising under its own policies.",
+              "Retention: the cookies stay in the visitor’s browser for about 90 days, and Meta keeps the information it receives for up to two years under its terms. The information is processed on Meta’s servers in the United States and other countries.",
+              "When it runs: only when the device’s time zone is set to Korea, and never when the browser sends a Do Not Track or Global Privacy Control signal.",
+            ]}
+          />
+          <P>
+            How to opt out: use the button below to turn measurement off in this browser (this also
+            deletes the cookies above). You can also block cookies or turn on a do-not-track signal
+            in your browser settings, or adjust the information used for ads in your Meta account’s
+            ad settings (https://www.facebook.com/adpreferences).
+          </P>
+          <AdMeasureSwitch lang="en" />
+
           <H3>6. Voice Processing</H3>
           <P>
             Voice input uses the device operating system’s speech recognition. If the device
@@ -845,7 +916,9 @@ export default function PrivacyPage() {
               (targeted) advertising
             </strong>
             , and we do not sell or share the personal information of consumers under 16 years
-            of age. To exercise these rights, contact <MailLink />.
+            of age. The website’s ad-measurement tool (Section 5.1) runs only for visitors whose
+            device time zone is set to Korea and never when the browser sends a Global Privacy
+            Control signal. To exercise these rights, contact <MailLink />.
           </P>
 
           <H3>12. Region-Specific Notices</H3>
@@ -966,6 +1039,43 @@ export default function PrivacyPage() {
   );
 }
 
+/* ---------------- 5.1 광고 성과 측정 끄기 단추 ---------------- */
+
+const AD_SWITCH = {
+  ko: {
+    turnOff: "이 브라우저에서 광고 성과 측정 끄기",
+    turnOn: "다시 켜기",
+    on: "지금 이 브라우저의 선택: 켜짐 (위 동작 조건에 맞을 때만 실제로 동작합니다)",
+    off: "지금 이 브라우저의 선택: 꺼짐 — 이 브라우저에서는 Meta로 아무것도 보내지 않습니다.",
+  },
+  en: {
+    turnOff: "Turn off ad measurement in this browser",
+    turnOn: "Turn it back on",
+    on: "This browser’s choice: on (it only runs when the conditions above are met)",
+    off: "This browser’s choice: off — nothing is sent to Meta from this browser.",
+  },
+} as const;
+
+/** 방문자가 이 브라우저에서 측정을 끄는 단추. 선택은 브라우저에만 저장된다(src/lib/metaPixel.ts). */
+function AdMeasureSwitch({ lang }: { lang: "ko" | "en" }) {
+  const off = useSyncExternalStore(subscribeAdMeasure, adMeasureOff, () => false);
+  const c = AD_SWITCH[lang];
+  return (
+    <div className="mt-4 rounded-2xl bg-white p-4 ring-1 ring-grape-100/70 clay-shadow-sm">
+      <p className="text-[14px] leading-[1.6] text-ink-700" aria-live="polite">
+        {off ? c.off : c.on}
+      </p>
+      <button
+        type="button"
+        onClick={() => setAdMeasureOff(!off)}
+        className="font-display mt-3 inline-flex min-h-[44px] items-center rounded-full bg-grape-50 px-4 py-2 text-[13.5px] font-semibold text-grape-700 ring-1 ring-grape-100 transition hover:bg-grape-100"
+      >
+        {off ? c.turnOn : c.turnOff}
+      </button>
+    </div>
+  );
+}
+
 /* ---------------- typography helpers ---------------- */
 
 function Section({
@@ -1059,7 +1169,10 @@ function ContactRow({ label, value }: { label: string; value: React.ReactNode })
 const SUMMARY_ROWS: { k: string; v: string }[] = [
   { k: "대상 연령", v: "만 3–7세 어린이를 위한 서비스입니다." },
   { k: "광고", v: "표시하지 않습니다." },
-  { k: "추적", v: "광고 목적의 사용자 추적을 하지 않습니다." },
+  {
+    k: "추적",
+    v: "앱에서는 광고 목적의 사용자 추적을 하지 않습니다. 보호자용 안내 웹사이트에서만 광고 성과 측정 도구(Meta 픽셀)를 쓰며, 방문자가 끌 수 있습니다(5.1).",
+  },
   { k: "광고 식별자", v: "IDFA, AAID 등 광고 식별자를 사용하지 않습니다." },
   {
     k: "카메라 · 음성 원본",
@@ -1078,7 +1191,7 @@ const SUMMARY_ROWS: { k: string; v: string }[] = [
     k: "서비스 · AI 개선",
     v: "비식별 · 집계 데이터를 서비스와 AI 품질 개선에 사용할 수 있습니다.",
   },
-  { k: "데이터 판매", v: "개인정보를 판매하거나 공유하지 않습니다." },
+  { k: "데이터 판매", v: "개인정보를 판매하지 않으며, 아이의 정보를 광고 사업자에게 제공하지 않습니다." },
   {
     k: "삭제 · 권리",
     v: "앱 내 [설정 > 개인정보 및 보안 > 계정 삭제]로 직접 영구 삭제할 수 있습니다.",

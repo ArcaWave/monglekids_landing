@@ -1,6 +1,6 @@
 import { Sparkles, Play } from "lucide-react";
 import HeroMock from "./HeroMock";
-import StoreBadges from "./StoreBadges";
+import GetApp from "./GetApp";
 import Cloud from "./Cloud";
 import CloudScape from "./CloudScape";
 import { useLang, withBreaks } from "../i18n/LanguageContext";
@@ -52,7 +52,7 @@ export default function Hero() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <StoreBadges />
+            <GetApp place="hero" />
             <button
               onClick={() => scrollTo("experience")}
               className="group inline-flex items-center justify-center gap-2 rounded-full bg-white/80 px-5 py-3.5 text-[15px] font-semibold text-ink-800 ring-1 ring-grape-100 backdrop-blur transition hover:bg-white clay-shadow-sm"

@@ -1,7 +1,7 @@
 import Cloud from "./Cloud";
 import CloudScape from "./CloudScape";
 import { useLang, withBreaks } from "../i18n/LanguageContext";
-import StoreBadges from "./StoreBadges";
+import GetApp from "./GetApp";
 
 export default function FinalCTA() {
   const { t } = useLang();
@@ -72,7 +72,7 @@ export default function FinalCTA() {
               <span className="text-grape-700">{f.titleHighlight}</span>
             </h2>
 
-            <StoreBadges className="mt-8 justify-center" />
+            <GetApp place="final" className="mt-8" center />
           </div>
         </div>
       </div>
