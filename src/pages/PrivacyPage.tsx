@@ -10,8 +10,8 @@ import { SITE } from "../seo/site";
 
 const EFFECTIVE_DATE_KO = "2026년 6월 13일";
 const EFFECTIVE_DATE_EN = "June 13, 2026";
-const LAST_UPDATED_KO = "2026년 12월 20일";
-const LAST_UPDATED_EN = "December 20, 2026";
+const LAST_UPDATED_KO = "2026년 12월 24일";
+const LAST_UPDATED_EN = "December 24, 2026";
 const ADDRESS_KO = "서울특별시 성북구 보문로29가길 48";
 const ADDRESS_EN = "48 Bomun-ro 29ga-gil, Seongbuk-gu, Seoul, Republic of Korea";
 const BIZ_NO = SITE.operator.bizRegNo;
@@ -162,7 +162,8 @@ export default function PrivacyPage() {
           <P>
             몽글키즈는 아이가 카메라로 색을 찾거나 손동작 미션을 할 때 카메라 영상을 저장하지
             않습니다. 카메라·마이크는 손동작 좌표나 인식된 텍스트 같은 “파생 신호”만 만드는 데
-            쓰입니다. 원본 영상·사진은 기기 안에서만 처리되며, 음성은 가능하면 기기 안에서 처리하고
+            쓰입니다. 놀이하는 동안 아이의 얼굴이 카메라에 비칠 수 있지만, 누구인지 알아보지
+            않습니다. 원본 영상·사진은 기기 안에서만 처리되며, 음성은 가능하면 기기 안에서 처리하고
             그렇지 않으면 기기 운영체제의 음성 인식(Apple·Google)으로 처리됩니다. 어느 경우에도
             원본은 저장하지 않습니다.
           </P>
@@ -186,7 +187,8 @@ export default function PrivacyPage() {
             7. The Monglekids app does not show ads, does not track users for advertising, and
             does not use advertising identifiers, and we do not sell personal information. Raw
             camera video, photos, and voice recordings are processed on device whenever possible
-            and are not stored. We may use de-identified, aggregate data and crash-diagnostic
+            and are not stored. A child’s face may be in the camera picture, but the app does not
+            identify anyone. We may use de-identified, aggregate data and crash-diagnostic
             information (Sentry) to improve our service and AI quality.
           </P>
           <P>
@@ -268,19 +270,33 @@ export default function PrivacyPage() {
           <H4>2.4 카메라 · 음성의 파생 신호 (원본 미저장)</H4>
           <P>
             서비스는 색 찾기, 손 동작 인식, 음성 입력 등을 위해 카메라와 마이크를 사용할 수
-            있습니다. 이때 회사는 아래와 같은 <strong>파생 신호</strong>만 처리하며, 원본 영상·사진·음성은
-            기기 내에서만 처리되고 저장하지 않습니다.
+            있습니다. 이때 회사는 아래와 같은 <strong>파생 신호</strong>만 처리합니다. 원본 영상·사진은
+            기기 내에서만 처리되고 음성은 6조에 따라 처리되며, 원본은 저장하지 않습니다.
           </P>
           <UL
             items={[
-              "카메라 파생 신호: 손동작 좌표, 제스처 라벨, 인식 성공 여부",
+              "카메라 파생 신호: 손동작 좌표, 제스처 라벨, 인식 성공 여부, 바로 선 얼굴이 보이는지 여부 (iPad — 화면 방향을 맞추는 용도)",
               "음성 파생 신호: 인식된 전사 텍스트, 응답 라벨",
             ]}
           />
           <P>
             카메라 영상·사진 원본은 Apple Vision Framework, MediaPipe 등 기기 내 처리 기술로 실시간
             처리되며, 회사 서버로 전송되거나 저장되지 않습니다. 음성 원본은 6조에 따라 처리되며,
-            역시 회사 서버로 전송되거나 저장되지 않습니다.
+            역시 회사 서버로 전송되거나 저장되지 않습니다. 다만 카메라 놀이의 결과(카메라를 썼는지,
+            손동작으로 한 단계와 눌러서 한 단계가 몇 개인지, 손이 보인 시간의 비율)는 2.3의 활동
+            기록으로 저장됩니다.
+          </P>
+          <P>
+            <strong>아이의 얼굴</strong> — 카메라 놀이를 하는 동안 아이의 얼굴이 카메라에 비칠 수
+            있습니다. iPad에서는 화면을 바른 방향으로 보여 주기 위해, 바로 선 얼굴이 보이는지도 기기
+            안에서 확인합니다. 얼굴로 누구인지 알아보지 않습니다. 얼굴 영상과 얼굴 정보는 저장하거나
+            보내지 않으므로 따로 보관하는 기간이 없습니다. 제3자에게 제공하거나 광고에 쓰지도
+            않습니다. 카메라를 켜지 않아도 같은 놀이를 화면을 눌러서 할 수 있습니다.
+          </P>
+          <P>
+            지금은 얼굴이나 표정에 반응하는 놀이가 없습니다. 그런 놀이(예: 웃는 표정 따라 하기)를
+            넣게 되면, 아이가 처음 쓰기 전에 앱에서 보호자에게 설명하고 묻습니다. 그때도 영상과 얼굴
+            정보는 저장하거나 보내지 않습니다.
           </P>
 
           <H4>2.5 AI 기능 사용 기록</H4>
@@ -651,7 +667,7 @@ export default function PrivacyPage() {
           </P>
           <UL
             items={[
-              "camera-derived signals: hand-gesture coordinates, gesture labels, recognition success",
+              "camera-derived signals: hand-gesture coordinates, gesture labels, recognition success, and whether an upright face is in view (iPad — to show the picture the right way up)",
               "voice-derived signals: recognized transcript text, response labels",
             ]}
           />
@@ -659,7 +675,22 @@ export default function PrivacyPage() {
             Raw camera video and photos are processed in real time using on-device technologies
             such as Apple Vision Framework and MediaPipe and are not uploaded to or stored on our
             servers. Raw voice is handled as described in Section 6 and is likewise never uploaded
-            to or stored on our servers.
+            to or stored on our servers. The results of camera play (whether the camera was used,
+            how many steps were done with hand movements and how many by touch, and how much of the
+            time a hand was in view) are stored with the activity records described in 2.3.
+          </P>
+          <P>
+            <strong>Your child’s face</strong> — Your child’s face may be in the camera picture
+            during camera play. On an iPad, the app also checks, on the device, whether it sees an
+            upright face, so that it can show the picture the right way up. We do not use the face
+            to identify anyone. Pictures of the face and face information are not saved or sent, so
+            nothing is retained. They are not shared with third parties or used for advertising. The
+            same activities can also be played by touch, without the camera.
+          </P>
+          <P>
+            No activity responds to a face or an expression today. If we add one, such as copying a
+            smile, we will explain it in the app and ask the guardian before the child first uses
+            it. The picture and the face information will still not be saved or sent.
           </P>
 
           <H4>2.5 AI Feature Usage Records</H4>
