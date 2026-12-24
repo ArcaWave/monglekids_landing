@@ -3,9 +3,9 @@
  */
 
 export const SITE = {
-  name: "MongleKids",
+  name: "Monglekids",
   brandKo: "몽글키즈",
-  brandEn: "MongleKids",
+  brandEn: "Monglekids",
   url: "https://www.monglekids.com",
   defaultLocale: "ko_KR",
   altLocale: "en_US",
@@ -66,7 +66,7 @@ export const SITE = {
 
   /**
    * sameAs profile URLs. Placeholders for now — used by Organization JSON-LD
-   * to help search engines and AI assistants link MongleKids to our other
+   * to help search engines and AI assistants link Monglekids to our other
    * surfaces. Update these when real profiles exist.
    */
   sameAs: [

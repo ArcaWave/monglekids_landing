@@ -21,7 +21,7 @@ Did you notice there's not a single watch-only step? Speaking, choosing, buildin
 
 One father wrote: *"Even after closing the app, my kid kept talking about the bridge at the dinner table. That never once happened after YouTube."*
 
-That's the sentence we most wanted to hear. Conversation that continues off-screen — that's the kind of learning MongleKids is built for.
+That's the sentence we most wanted to hear. Conversation that continues off-screen — that's the kind of learning Monglekids is built for.
 
 ## Coming next
 
@@ -29,4 +29,4 @@ We'll show how the parent report presents your child's growth as a *flow, not a 
 
 Beta seats are still open. Save your child's spot on our homepage. 🎈
 
-— The MongleKids team
+— The Monglekids team

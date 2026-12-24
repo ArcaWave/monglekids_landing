@@ -1,8 +1,8 @@
-# MongleKids · 몽글키즈
+# Monglekids · 몽글키즈
 
 AI creative growth companion landing page for kids ages 5–9.
 
-A polished, conversion-focused marketing site positioning MongleKids as an AI-era childhood growth platform — not another curriculum app, not another AI tutor.
+A polished, conversion-focused marketing site positioning Monglekids as an AI-era childhood growth platform — not another curriculum app, not another AI tutor.
 
 ## Stack
 

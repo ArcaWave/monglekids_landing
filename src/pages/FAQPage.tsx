@@ -115,7 +115,7 @@ const COPY = {
         title: "About the service",
         items: [
           {
-            q: "What is MongleKids?",
+            q: "What is Monglekids?",
             a: "An AI creative growth companion for kids aged 3–7. Through daily missions and conversations with an AI friend, kids grow creativity, curiosity, self-direction, and expression — a STEAM and AI learning experience designed around the child.",
           },
           {
@@ -220,9 +220,9 @@ export default function FAQPage() {
             "몽글키즈에 대해 부모님들이 가장 자주 묻는 질문을 카테고리별로 정리했습니다. 서비스 소개, 교육 방식, 이용 조건, 개인정보 보호, 베타 프로그램.",
         }
       : {
-          title: "FAQ · MongleKids Questions Parents Ask | Early Education, AI, STEAM",
+          title: "FAQ · Monglekids Questions Parents Ask | Early Education, AI, STEAM",
           description:
-            "What parents ask most about MongleKids — organized by topic: about the service, educational approach, practical questions, privacy, and the beta program.",
+            "What parents ask most about Monglekids — organized by topic: about the service, educational approach, practical questions, privacy, and the beta program.",
         };
 
   return (

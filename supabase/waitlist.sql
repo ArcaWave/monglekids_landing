@@ -1,5 +1,5 @@
 -- ============================================================
--- MongleKids landing waitlist
+-- Monglekids landing waitlist
 -- Run this once in the Supabase SQL Editor (Dashboard → SQL).
 -- ============================================================
 

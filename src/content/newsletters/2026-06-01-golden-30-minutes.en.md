@@ -19,10 +19,10 @@ The same screen time changes direction with a single question. After a video, tr
 
 If your child says "just make it really big!", ask one step more: "How big? Big enough for how many elephants?" That *one step further* is exactly where thinking grows.
 
-## How MongleKids builds this in
+## How Monglekids builds this in
 
 Moong always asks one step further after every answer. Even on evenings when parents are running on empty, the golden window doesn't just slip away — that's the standard we design every mission against.
 
 Try just one of the three tonight. Your child's answer will run longer than you expect. 🎈
 
-— The MongleKids team
+— The Monglekids team

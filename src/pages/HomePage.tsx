@@ -29,9 +29,9 @@ export default function HomePage() {
         }
       : {
           title:
-            "MongleKids · Creative Learning with AI Characters for Ages 3–7 | Play-based Education",
+            "Monglekids · Creative Learning with AI Characters for Ages 3–7 | Play-based Education",
           description:
-            "MongleKids is a play-based creative learning service for ages 3–7. Kids talk, make, and express with AI characters — growing creativity, thinking, expression, and social-emotional skills. With reports parents can trust.",
+            "Monglekids is a play-based creative learning service for ages 3–7. Kids talk, make, and express with AI characters — growing creativity, thinking, expression, and social-emotional skills. With reports parents can trust.",
         };
 
   const jsonLd = [

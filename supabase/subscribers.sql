@@ -1,5 +1,5 @@
 -- ============================================================
--- MongleKids newsletter subscribers
+-- Monglekids newsletter subscribers
 -- Run this once in the Supabase SQL Editor (Dashboard → SQL).
 --
 -- Security model (stricter than waitlist):

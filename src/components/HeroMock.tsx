@@ -33,7 +33,7 @@ export default function HeroMock() {
             aria-label={
               lang === "ko"
                 ? "몽글키즈 앱 실제 화면 — 프로필 선택부터 오늘의 놀이 시작까지"
-                : "MongleKids app preview — from profile select to starting today's play"
+                : "Monglekids app preview — from profile select to starting today's play"
             }
             className="block aspect-[2388/1668] w-full object-cover"
           />

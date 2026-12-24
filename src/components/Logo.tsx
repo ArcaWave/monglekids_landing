@@ -17,7 +17,7 @@ export default function Logo({ className = "h-[52px] md:h-[70px]" }: Props) {
   return (
     <img
       src={isEn ? "/brand/logo-en-orange.png" : "/brand/logo-ko-orange.png"}
-      alt={isEn ? "Monglekids" : "몽글키즈 MongleKids"}
+      alt={isEn ? "Monglekids" : "몽글키즈 Monglekids"}
       className={`w-auto select-none ${className}`}
       draggable={false}
     />

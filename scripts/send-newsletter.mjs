@@ -36,7 +36,7 @@ if (!file) {
 }
 
 const { RESEND_API_KEY, SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY } = process.env;
-const RESEND_FROM = process.env.RESEND_FROM ?? "MongleKids <onboarding@resend.dev>";
+const RESEND_FROM = process.env.RESEND_FROM ?? "Monglekids <onboarding@resend.dev>";
 if (!dry && (!RESEND_API_KEY || !SUPABASE_URL || !SUPABASE_SERVICE_ROLE_KEY)) {
   console.error("Missing env: RESEND_API_KEY, SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY");
   process.exit(1);
@@ -66,7 +66,7 @@ const bodyHtml = marked.parse(body, { async: false });
 
 // Personal display name per language; address comes from RESEND_FROM.
 const fromAddr = /<([^>]+)>/.exec(RESEND_FROM)?.[1] ?? RESEND_FROM.trim();
-const FROM = lang === "ko" ? `몽글키즈 <${fromAddr}>` : `MongleKids <${fromAddr}>`;
+const FROM = lang === "ko" ? `몽글키즈 <${fromAddr}>` : `Monglekids <${fromAddr}>`;
 const REPLY_TO = "help@arcawave.xyz";
 
 // Plain letter shell — matches api/_lib/email.ts. No images, no card,
@@ -81,7 +81,7 @@ function shell(unsubToken, slug) {
   const unsub =
     lang === "ko"
       ? `몽글키즈 소식 수신에 동의하셔서 보내드렸어요. 더 받고 싶지 않으시면 <a href="${SITE_URL}/unsubscribe?token=${unsubToken}" style="color:#8a7a68;">수신거부</a>를 눌러주세요.`
-      : `You're receiving this because you subscribed to MongleKids updates. <a href="${SITE_URL}/unsubscribe?token=${unsubToken}" style="color:#8a7a68;">Unsubscribe</a> anytime.`;
+      : `You're receiving this because you subscribed to Monglekids updates. <a href="${SITE_URL}/unsubscribe?token=${unsubToken}" style="color:#8a7a68;">Unsubscribe</a> anytime.`;
   return `<!doctype html>
 <html lang="${lang}"><body style="margin:0;padding:24px 16px;background:#ffffff;">
 <div style="max-width:600px;margin:0 auto;font-family:'Apple SD Gothic Neo','Malgun Gothic',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.8;color:#333333;">

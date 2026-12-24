@@ -11,7 +11,7 @@
  *
  * Env (server-only, never VITE_-prefixed):
  *  - RESEND_API_KEY   required to actually send
- *  - RESEND_FROM      e.g. `MongleKids <news@monglekids.com>`
+ *  - RESEND_FROM      e.g. `Monglekids <news@monglekids.com>`
  *                     (domain must be verified in Resend first)
  */
 
@@ -26,9 +26,9 @@ export function unsubscribeUrl(token: string): string {
 
 /** Sender address from RESEND_FROM, with a per-language display name. */
 function fromFor(lang: Lang): string {
-  const raw = process.env.RESEND_FROM ?? "MongleKids <onboarding@resend.dev>";
+  const raw = process.env.RESEND_FROM ?? "Monglekids <onboarding@resend.dev>";
   const addr = /<([^>]+)>/.exec(raw)?.[1] ?? raw.trim();
-  return lang === "ko" ? `몽글키즈 <${addr}>` : `MongleKids <${addr}>`;
+  return lang === "ko" ? `몽글키즈 <${addr}>` : `Monglekids <${addr}>`;
 }
 
 /**
@@ -45,7 +45,7 @@ export function emailShell(opts: {
   const unsub =
     lang === "ko"
       ? `몽글키즈 소식 수신에 동의하셔서 보내드렸어요. 더 받고 싶지 않으시면 <a href="${unsubscribeUrl(unsubscribeToken)}" style="color:#8a7a68;">수신거부</a>를 눌러주세요.`
-      : `You're receiving this because you subscribed to MongleKids updates. <a href="${unsubscribeUrl(unsubscribeToken)}" style="color:#8a7a68;">Unsubscribe</a> anytime.`;
+      : `You're receiving this because you subscribed to Monglekids updates. <a href="${unsubscribeUrl(unsubscribeToken)}" style="color:#8a7a68;">Unsubscribe</a> anytime.`;
 
   return `<!doctype html>
 <html lang="${lang}">
@@ -75,17 +75,17 @@ export function welcomeEmail(lang: Lang, unsubscribeToken: string): {
         <p style="margin:0 0 16px;">궁금한 점이나 하고 싶은 이야기가 있으면 이 메일에 그냥 답장해 주세요. 저희가 직접 읽고 답장드립니다.</p>
         <p style="margin:0;">몽글키즈 팀 드림</p>`
       : `
-        <p style="margin:0 0 16px;">Hello, this is the MongleKids team.</p>
+        <p style="margin:0 0 16px;">Hello, this is the Monglekids team.</p>
         <p style="margin:0 0 16px;">Thank you for subscribing. We'll occasionally send you product news, creative learning ideas to try with your child, and beta &amp; launch updates — always with care.</p>
         <p style="margin:0 0 16px;">You can browse past issues anytime at <a href="${SITE_URL}/news" style="color:#a6694c;">monglekids.com/news</a>.</p>
         <p style="margin:0 0 16px;">If you have any questions or thoughts, just reply to this email — a real person reads and answers every reply.</p>
-        <p style="margin:0;">— The MongleKids team</p>`;
+        <p style="margin:0;">— The Monglekids team</p>`;
 
   return {
     subject:
       lang === "ko"
         ? "몽글키즈 구독을 환영해요"
-        : "Welcome to MongleKids updates",
+        : "Welcome to Monglekids updates",
     html: emailShell({ lang, bodyHtml, unsubscribeToken }),
     from: fromFor(lang),
   };
@@ -99,7 +99,7 @@ export async function sendEmail(opts: {
   from?: string;
 }): Promise<boolean> {
   const apiKey = process.env.RESEND_API_KEY;
-  const from = opts.from ?? process.env.RESEND_FROM ?? "MongleKids <onboarding@resend.dev>";
+  const from = opts.from ?? process.env.RESEND_FROM ?? "Monglekids <onboarding@resend.dev>";
   if (!apiKey) {
     console.warn("[email] RESEND_API_KEY missing — email skipped");
     return false;

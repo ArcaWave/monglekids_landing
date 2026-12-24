@@ -39,14 +39,14 @@ export default function TermsPage() {
   return (
     <>
       <SEO
-        title="이용약관 · 몽글키즈 (MongleKids Terms of Service)"
-        description="몽글키즈(MongleKids) 이용약관. 아르카웨이브(Arcawave)가 운영하는 어린이 창의융합·AI 교육 서비스의 이용 조건, 구독·결제·환불, 지식재산권, 책임 범위 안내 (한국어 + English)."
+        title="이용약관 · 몽글키즈 (Monglekids Terms of Service)"
+        description="몽글키즈(Monglekids) 이용약관. 아르카웨이브(Arcawave)가 운영하는 어린이 창의융합·AI 교육 서비스의 이용 조건, 구독·결제·환불, 지식재산권, 책임 범위 안내 (한국어 + English)."
         path="/terms"
         jsonLd={[
           webPageSchema({
             url: "/terms",
             name: "Terms of Service · 몽글키즈",
-            description: "MongleKids Terms of Service. Bilingual (Korean + English).",
+            description: "Monglekids Terms of Service. Bilingual (Korean + English).",
           }),
           breadcrumbSchema([
             { name: "Home", url: "/" },
@@ -70,9 +70,9 @@ export default function TermsPage() {
             Terms of Service
           </span>
           <h1 className="mt-4 text-balance text-[28px] font-bold leading-[1.28] tracking-tight text-ink-900 sm:text-[34px]">
-            몽글키즈(MongleKids) 이용약관
+            몽글키즈(Monglekids) 이용약관
             <br />
-            <span className="text-ink-700">MongleKids Terms of Service</span>
+            <span className="text-ink-700">Monglekids Terms of Service</span>
           </h1>
           <dl className="mt-6 space-y-1.5 text-[14px] text-ink-700">
             <Meta label="시행일 / Effective Date" value={`${EFFECTIVE_KO} / ${EFFECTIVE_EN}`} />
@@ -86,7 +86,7 @@ export default function TermsPage() {
           <H3>제1조 (목적 및 운영자)</H3>
           <P>
             본 약관은 아르카웨이브(Arcawave)(이하 “회사”)가 운영하는 어린이 창의융합(STEAM) ·
-            AI 교육 서비스 몽글키즈(MongleKids)(이하 “서비스”)의 이용 조건과 회사·이용자 간의
+            AI 교육 서비스 몽글키즈(Monglekids)(이하 “서비스”)의 이용 조건과 회사·이용자 간의
             권리 · 의무를 정합니다. 서비스에 가입하거나 이용하면 본 약관에 동의한 것으로
             봅니다.
           </P>
@@ -240,7 +240,7 @@ export default function TermsPage() {
         <Section id="en" title="Terms of Service (English)">
           <H3>1. Purpose & Operator</H3>
           <P>
-            These Terms govern the use of MongleKids (the “Service”), a children’s
+            These Terms govern the use of Monglekids (the “Service”), a children’s
             creative-convergence (STEAM) and AI education service operated by Arcawave (the
             “Company”). By signing up for or using the Service, you agree to these Terms.
           </P>

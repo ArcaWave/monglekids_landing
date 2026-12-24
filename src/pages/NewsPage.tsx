@@ -20,7 +20,7 @@ const COPY = {
   },
   en: {
     eyebrow: "MONGLE NEWS",
-    title: "MongleKids News",
+    title: "Monglekids News",
     sub: "Product news, creative learning ideas, and launch stories — issue by issue.",
     archiveTitle: "Past issues",
     read: "Read",
@@ -41,9 +41,9 @@ export default function NewsPage() {
             "몽글키즈 뉴스레터 아카이브. 제품 소식, 아이와 함께하는 창의 교육 아이디어, 베타 · 출시 소식을 이메일로 받아보세요.",
         }
       : {
-          title: "News · MongleKids Newsletter | Product News & Learning Ideas",
+          title: "News · Monglekids Newsletter | Product News & Learning Ideas",
           description:
-            "The MongleKids newsletter archive. Subscribe for product news, creative learning ideas, and beta & launch updates.",
+            "The Monglekids newsletter archive. Subscribe for product news, creative learning ideas, and beta & launch updates.",
         };
 
   return (

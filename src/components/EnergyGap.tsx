@@ -9,7 +9,7 @@ import { useLang } from "../i18n/LanguageContext";
  * Two batteries say the state at a glance; the chart underneath shows
  * the whole evening: the space between the lines is the gap, it widens
  * at dinner time, and closes once the child falls asleep. Inside the
- * MongleKids moments the gap turns yellow and Moong pops in.
+ * Monglekids moments the gap turns yellow and Moong pops in.
  *
  * The SVG is drawn at the container's real pixel width (not a scaled
  * viewBox), so labels stay readable on phones.
@@ -418,7 +418,7 @@ export default function EnergyGap() {
               <span className="h-3 w-3 rounded-[4px] bg-[#f7d9c9]" /> {c.gap}
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <img src="/brand/moongi.png" alt="" aria-hidden className="h-4 w-4 object-contain" /> {lang === "ko" ? "몽글키즈 시간" : "MongleKids time"}
+              <img src="/brand/moongi.png" alt="" aria-hidden className="h-4 w-4 object-contain" /> {lang === "ko" ? "몽글키즈 시간" : "Monglekids time"}
             </span>
           </div>
 
@@ -452,7 +452,7 @@ export default function EnergyGap() {
               <text x={PAD_L + 12} y={TOP + 4} fontSize={15} aria-hidden>☀️</text>
               <text x={W - PAD_R - 12} y={TOP + 4} fontSize={15} textAnchor="end" aria-hidden>🌙</text>
 
-              {/* the gap, and the MongleKids moments inside it */}
+              {/* the gap, and the Monglekids moments inside it */}
               <g className="transition-opacity duration-700" style={{ transitionDelay: drawn ? "600ms" : "0ms" }} opacity={drawn ? 1 : 0}>
                 <path d={paths.area} fill="#f7d9c9" opacity={0.75} />
                 <path d={paths.area} fill="#f6df95" opacity={0.85} clipPath="url(#eg-moments)" />
@@ -495,7 +495,7 @@ export default function EnergyGap() {
               <circle cx={nowX} cy={cY} r={7} fill={CHILD_C} stroke="#fff" strokeWidth={3} />
               <circle cx={nowX} cy={pY} r={7} fill={PARENT_C} stroke="#fff" strokeWidth={3} />
 
-              {/* Moong shows up in the MongleKids moments */}
+              {/* Moong shows up in the Monglekids moments */}
               {moment && (
                 <g>
                   <image href="/brand/moongi.png" x={mX - mSize / 2} y={mY} width={mSize} height={mSize} />
@@ -523,7 +523,7 @@ export default function EnergyGap() {
                 </text>
               ))}
 
-              {/* MongleKids moments along the bottom */}
+              {/* Monglekids moments along the bottom */}
               {MOMENTS.map((m) => {
                 const x = xOf(m.from);
                 const w = xOf(m.to) - x;

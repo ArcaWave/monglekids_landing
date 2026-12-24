@@ -63,7 +63,7 @@ const COPY = {
   },
   en: {
     eyebrow: "NEWSLETTER",
-    title: "Get MongleKids updates",
+    title: "Get Monglekids updates",
     sub: "Get new play missions, app updates, and creative learning ideas by email.",
     email: "Email",
     emailPh: "hello@example.com",
@@ -87,12 +87,12 @@ const COPY = {
     interests: "What interests you? (optional)",
     interestOptions: ["Product news", "Learning ideas", "App updates & events"],
     consent:
-      "I agree to receive MongleKids emails and understand I can unsubscribe at any time.",
+      "I agree to receive Monglekids emails and understand I can unsubscribe at any time.",
     submit: "Subscribe",
     submitting: "Subscribing…",
     successTitle: "You're subscribed!",
     successBody:
-      "We'll send occasional MongleKids updates. Check your inbox for a welcome note.",
+      "We'll send occasional Monglekids updates. Check your inbox for a welcome note.",
     successHint:
       "If our email lands in the Promotions tab, drag it to Primary — you won't miss the next issue.",
     successReset: "Subscribe with another email",

@@ -1,4 +1,4 @@
-# MongleKids — robots.txt
+# Monglekids — robots.txt
 # https://www.monglekids.com
 
 User-agent: *

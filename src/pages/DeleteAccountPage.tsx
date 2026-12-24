@@ -32,15 +32,15 @@ export default function DeleteAccountPage() {
   return (
     <>
       <SEO
-        title="계정 삭제 안내 · 몽글키즈 (MongleKids Account Deletion)"
-        description="몽글키즈(MongleKids) 계정 및 데이터 삭제 방법 안내. 앱 내 즉시 삭제 또는 이메일 요청으로 계정과 모든 관련 데이터를 삭제할 수 있습니다. How to delete your MongleKids account and data."
+        title="계정 삭제 안내 · 몽글키즈 (Monglekids Account Deletion)"
+        description="몽글키즈(Monglekids) 계정 및 데이터 삭제 방법 안내. 앱 내 즉시 삭제 또는 이메일 요청으로 계정과 모든 관련 데이터를 삭제할 수 있습니다. How to delete your Monglekids account and data."
         path="/delete-account"
         jsonLd={[
           webPageSchema({
             url: "/delete-account",
-            name: "계정 삭제 안내 · MongleKids Account Deletion",
+            name: "계정 삭제 안내 · Monglekids Account Deletion",
             description:
-              "How to delete your MongleKids account and associated data. Bilingual (Korean + English).",
+              "How to delete your Monglekids account and associated data. Bilingual (Korean + English).",
           }),
           breadcrumbSchema([
             { name: "Home", url: "/" },
@@ -64,9 +64,9 @@ export default function DeleteAccountPage() {
             Account Deletion
           </span>
           <h1 className="mt-4 text-balance text-[28px] font-bold leading-[1.28] tracking-tight text-ink-900 sm:text-[34px]">
-            몽글키즈(MongleKids) 계정 삭제 안내
+            몽글키즈(Monglekids) 계정 삭제 안내
             <br />
-            <span className="text-ink-700">MongleKids Account Deletion</span>
+            <span className="text-ink-700">Monglekids Account Deletion</span>
           </h1>
         </header>
 
@@ -108,14 +108,14 @@ export default function DeleteAccountPage() {
         {/* ---------- English ---------- */}
         <Section title="Account Deletion (English)">
           <P>
-            You can request deletion of your MongleKids account and associated data in either of
+            You can request deletion of your Monglekids account and associated data in either of
             the two ways below.
           </P>
 
           <H3>Method 1 — Delete directly in the app (immediate)</H3>
           <OL
             items={[
-              "Open the MongleKids app → tap ⚙️ at the top right of the village screen (solve the parental-gate question)",
+              "Open the Monglekids app → tap ⚙️ at the top right of the village screen (solve the parental-gate question)",
               "At the bottom of Settings, tap [Delete Account] → confirm",
             ]}
           />

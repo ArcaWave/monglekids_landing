@@ -34,7 +34,7 @@ const COPY = {
   en: {
     title: "Unsubscribe",
     confirmBody:
-      "Stop receiving MongleKids newsletter emails? Click the button below to confirm.",
+      "Stop receiving Monglekids newsletter emails? Click the button below to confirm.",
     confirm: "Confirm unsubscribe",
     working: "Working…",
     doneTitle: "You've been unsubscribed",
@@ -68,8 +68,8 @@ export default function UnsubscribePage() {
   return (
     <div className="relative min-h-screen overflow-x-clip bg-cream-50 text-ink-800">
       <SEO
-        title={lang === "ko" ? "수신거부 · 몽글키즈" : "Unsubscribe · MongleKids"}
-        description="MongleKids newsletter unsubscribe."
+        title={lang === "ko" ? "수신거부 · 몽글키즈" : "Unsubscribe · Monglekids"}
+        description="Monglekids newsletter unsubscribe."
         path="/unsubscribe"
         noindex
       />

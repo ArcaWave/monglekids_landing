@@ -32,7 +32,7 @@ export default function PrivacyPage() {
   return (
     <>
       <SEO
-        title="개인정보처리방침 · 몽글키즈 (MongleKids Privacy Policy)"
+        title="개인정보처리방침 · 몽글키즈 (Monglekids Privacy Policy)"
         description="몽글키즈(Monglekids) 개인정보처리방침. 아르카웨이브(Arcawave)가 운영하는 만 3–7세 어린이용 창의융합·AI 교육 서비스의 개인정보 수집·이용·보관·보호 정책 (한국어 + English)."
         path="/privacy"
         jsonLd={[
@@ -40,7 +40,7 @@ export default function PrivacyPage() {
             url: "/privacy",
             name: "Privacy Policy · 몽글키즈",
             description:
-              "MongleKids privacy policy. Bilingual (Korean + English).",
+              "Monglekids privacy policy. Bilingual (Korean + English).",
           }),
           breadcrumbSchema([
             { name: "Home", url: "/" },

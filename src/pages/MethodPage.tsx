@@ -75,12 +75,12 @@ const COPY = {
   en: {
     eyebrow: "OUR METHOD",
     title: "We start from a question, not the answer.",
-    sub: "How MongleKids weaves STEAM, AI, and four core competencies into one growth flow.",
+    sub: "How Monglekids weaves STEAM, AI, and four core competencies into one growth flow.",
     intro:
       "There are already plenty of bite-sized learning apps. We focus on something else: not “what did the child do today,” but “how is this child growing over time.” Missions, conversation, creation, and the parent report — every piece connects into one continuous arc.",
     pillarsTitle: "Four core competencies",
     pillarsBody:
-      "Every MongleKids mission is designed to nudge at least one of these four. We show them as a flow over time, not a score.",
+      "Every Monglekids mission is designed to nudge at least one of these four. We show them as a flow over time, not a score.",
     pillars: [
       {
         icon: Lightbulb,
@@ -151,9 +151,9 @@ export default function MethodPage() {
             "몽글키즈는 STEAM, AI, 4대 역량(문제해결 · 창의 · 자기주도 · 표현)을 하나의 성장 흐름으로 엮습니다. 정답이 아닌 좋은 질문, 보는 시간이 아닌 만드는 시간.",
         }
       : {
-          title: "Method · How MongleKids Teaches | STEAM, AI, Four Core Competencies",
+          title: "Method · How Monglekids Teaches | STEAM, AI, Four Core Competencies",
           description:
-            "MongleKids weaves STEAM, AI, and four competencies — problem-solving, creativity, self-direction, expression — into one growth flow. Better questions, active making, growth that's visible.",
+            "Monglekids weaves STEAM, AI, and four competencies — problem-solving, creativity, self-direction, expression — into one growth flow. Better questions, active making, growth that's visible.",
         };
 
   return (

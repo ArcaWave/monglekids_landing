@@ -51,11 +51,11 @@ const COPY = {
     openAppHint: "몽글키즈 앱이 깔린 기기에서 열려요",
   },
   en: {
-    seo: "Email verification · MongleKids",
+    seo: "Email verification · Monglekids",
     loading: "Checking…",
     okTitle: "Your email is verified",
     okBody:
-      "Go back to the MongleKids app and sign in with the email and password you signed up with. You can close this window.",
+      "Go back to the Monglekids app and sign in with the email and password you signed up with. You can close this window.",
     expiredTitle: "This link was already used or has expired",
     expiredBody:
       "Your email may already be verified. Try signing in to the app first. If it says your email still needs verification, sign up again in the app with the same email to get a new link.",
@@ -67,7 +67,7 @@ const COPY = {
       "Open the link in your sign-up email and this page will show the result. If you can sign in to the app, you're verified.",
     back: "Back to home",
     openApp: "Sign in on the app",
-    openAppHint: "Opens on a device with the MongleKids app",
+    openAppHint: "Opens on a device with the Monglekids app",
   },
 } as const;
 
@@ -105,7 +105,7 @@ export default function AuthConfirmedPage() {
     <div className="relative min-h-screen overflow-x-clip bg-cream-50 text-ink-800">
       <SEO
         title={c.seo}
-        description="MongleKids sign-up email verification."
+        description="Monglekids sign-up email verification."
         path="/auth/confirmed"
         noindex
       />

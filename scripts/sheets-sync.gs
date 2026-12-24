@@ -1,5 +1,5 @@
 /**
- * MongleKids · Google Sheets subscriber sync
+ * Monglekids · Google Sheets subscriber sync
  * ------------------------------------------------------------
  * Pulls the subscriber list from the site's admin API into this
  * spreadsheet. The Supabase service-role key never touches Google —
@@ -19,7 +19,7 @@
  *        e.g. Hour timer → every hour. Save.
  *
  * After setup: the sheet refreshes on the schedule, and the custom
- * "MongleKids ▸ Sync now" menu (added on open) refreshes on demand.
+ * "Monglekids ▸ Sync now" menu (added on open) refreshes on demand.
  */
 
 var HEADERS = [
@@ -107,7 +107,7 @@ function syncSubscribers() {
 /** Adds a "Sync now" menu item when the sheet is opened. */
 function onOpen() {
   SpreadsheetApp.getUi()
-    .createMenu("MongleKids")
+    .createMenu("Monglekids")
     .addItem("Sync now", "syncSubscribers")
     .addToUi();
 }

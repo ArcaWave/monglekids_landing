@@ -22,7 +22,7 @@ const ko = {
   },
   logo: {
     primary: "몽글키즈",
-    secondary: "MongleKids",
+    secondary: "Monglekids",
   },
   hero: {
     eyebrow: "만 3–7세 창의 놀이 앱 · 지금 출시",
@@ -148,7 +148,7 @@ const ko = {
 
 const en: typeof ko = {
   meta: {
-    docTitle: "MongleKids · Creative Learning with AI Characters",
+    docTitle: "Monglekids · Creative Learning with AI Characters",
   },
   nav: {
     play: "How kids play",
@@ -157,7 +157,7 @@ const en: typeof ko = {
     subscribe: "Get updates",
     news: "News",
     cta: "Get the app",
-    home: "MongleKids home",
+    home: "Monglekids home",
     open: "Open menu",
     close: "Close menu",
   },
@@ -167,7 +167,7 @@ const en: typeof ko = {
     full: "한국어",
   },
   logo: {
-    primary: "MongleKids",
+    primary: "Monglekids",
     secondary: "몽글키즈",
   },
   hero: {
@@ -185,20 +185,20 @@ const en: typeof ko = {
   getApp: {
     tabletOnly: "Made for tablets (iPad · Android tablets)",
     toTablet: "How to install on a tablet",
-    title: "Search for “MongleKids” on your tablet",
-    searchWord: "몽글키즈 MongleKids",
+    title: "Search for “Monglekids” on your tablet",
+    searchWord: "몽글키즈 Monglekids",
     searchWhere: "App Store · Google Play",
-    sub: "MongleKids is a tablet app. Find it in the App Store or Google Play on the tablet your child uses.",
+    sub: "Monglekids is a tablet app. Find it in the App Store or Google Play on the tablet your child uses.",
     sendTitle: "Or send the link to the tablet now",
     share: "Send link",
     copy: "Copy link",
     copied: "Copied",
     qr: "Or scan the QR with the tablet’s camera.",
-    qrAlt: "QR code for the MongleKids install link",
-    shareText: "MongleKids — open on a tablet to install",
+    qrAlt: "QR code for the Monglekids install link",
+    shareText: "Monglekids — open on a tablet to install",
     hereToo: "To install on this phone",
-    pageTitle: "Get MongleKids",
-    pageSub: "Search for “MongleKids” in the App Store or Google Play on the tablet your child uses.",
+    pageTitle: "Get Monglekids",
+    pageSub: "Search for “Monglekids” in the App Store or Google Play on the tablet your child uses.",
     redirecting: "Taking you to the store. If it doesn’t open, tap the button below.",
     desktopHint: "Scan the QR with a tablet’s camera to open the store.",
   },
@@ -253,7 +253,7 @@ const en: typeof ko = {
     quote: "“Screen time turned into talking time.”",
     quoteBy: "Beta parent of a 7-year-old",
     imageCaption: "Actual report screen",
-    imageAlt: "MongleKids parent report: today's one-liner, activity timeline, core skills",
+    imageAlt: "Monglekids parent report: today's one-liner, activity timeline, core skills",
     cta: "Download the app",
   },
   newsletter: {

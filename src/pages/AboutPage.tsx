@@ -50,14 +50,14 @@ const COPY = {
   en: {
     eyebrow: "ABOUT MONGLEKIDS",
     title: "Built for kids growing up in the AI era.",
-    sub: "The story behind MongleKids, made by Arcawave.",
+    sub: "The story behind Monglekids, made by Arcawave.",
     intro:
       "AI already has every answer. So what should the next generation actually grow up knowing how to do? Our answer isn't more facts — it's the power to ask, imagine, and express their own ideas.",
     sections: [
       {
         icon: Heart,
         title: "Why we built it",
-        body: "There is already plenty of content made for children. What's missing is a warm, safe space where kids can put out their own ideas. Parents are stuck between “let them watch more” and “cut screen time entirely.” MongleKids exists to show that screen time can be filled differently.",
+        body: "There is already plenty of content made for children. What's missing is a warm, safe space where kids can put out their own ideas. Parents are stuck between “let them watch more” and “cut screen time entirely.” Monglekids exists to show that screen time can be filled differently.",
       },
       {
         icon: Sparkles,
@@ -101,9 +101,9 @@ export default function AboutPage() {
         }
       : {
           title:
-            "About · The Story of MongleKids by Arcawave | Creative Learning · AI Education · EdTech",
+            "About · The Story of Monglekids by Arcawave | Creative Learning · AI Education · EdTech",
           description:
-            "MongleKids by Arcawave is an AI creative growth companion for kids aged 3–7. Our story — why we built it, what we believe, and where we're going.",
+            "Monglekids by Arcawave is an AI creative growth companion for kids aged 3–7. Our story — why we built it, what we believe, and where we're going.",
         };
 
   return (

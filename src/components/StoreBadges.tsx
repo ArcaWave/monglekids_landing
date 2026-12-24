@@ -78,7 +78,7 @@ export default function StoreBadges({
           small={t.hero.appStoreSmall}
           big="App Store"
           icon={<AppleLogo />}
-          label="App Store에서 몽글키즈 다운로드 / Download MongleKids on the App Store"
+          label="App Store에서 몽글키즈 다운로드 / Download Monglekids on the App Store"
           onClick={(e) => {
             e.currentTarget.href = appStoreUrl(lang);
             trackStoreClick("appstore", place);
@@ -91,7 +91,7 @@ export default function StoreBadges({
           small={t.hero.playStoreSmall}
           big="Google Play"
           icon={<PlayLogo />}
-          label="Google Play에서 몽글키즈 다운로드 / Get MongleKids on Google Play"
+          label="Google Play에서 몽글키즈 다운로드 / Get Monglekids on Google Play"
           onClick={(e) => {
             e.currentTarget.href = playStoreUrl();
             trackStoreClick("googleplay", place);

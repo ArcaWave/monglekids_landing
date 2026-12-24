@@ -1,5 +1,5 @@
 -- ============================================================
--- MongleKids · saved operational queries
+-- Monglekids · saved operational queries
 -- Paste these into the Supabase SQL Editor and use "Save query"
 -- so each becomes a one-click report. Results can be exported
 -- with the "Download CSV" button under the result grid.
