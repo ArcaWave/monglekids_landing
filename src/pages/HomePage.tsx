@@ -23,15 +23,15 @@ export default function HomePage() {
     lang === "ko"
       ? {
           title:
-            "몽글키즈 · AI 캐릭터와 소통하는 창의융합교육 | 만 3–7세 놀이 학습",
+            "몽글키즈 · 뭉이와 놀며 배우는 생활 습관 | 만 3–7세 태블릿 앱",
           description:
-            "몽글키즈는 AI 캐릭터와 함께 소통하는 만 3–7세 창의융합교육 서비스입니다. 말하고, 만들고, 표현하는 놀이로 창의성 · 사고력 · 표현력 · 사회성 · 정서를 키워요. 부모를 위한 성장 리포트 제공.",
+            "몽글키즈는 만 3–7세 아이를 위한 태블릿 앱입니다. 뭉이와 함께 손 씻기, 옷 입기, 같이 먹기, 정리하기 같은 짧은 생활 이야기로 놀아요. 부모 리포트를 제공합니다.",
         }
       : {
           title:
-            "Monglekids · Creative Learning with AI Characters for Ages 3–7 | Play-based Education",
+            "Monglekids · Everyday Habits Through Play | Tablet App for Ages 3–7",
           description:
-            "Monglekids is a play-based creative learning service for ages 3–7. Kids talk, make, and express with AI characters — growing creativity, thinking, expression, and social-emotional skills. With reports parents can trust.",
+            "Monglekids is a tablet app for ages 3–7. Children play short stories about washing hands, getting dressed, eating together and tidying up with a character named Moong. Includes a parent report.",
         };
 
   const jsonLd = [

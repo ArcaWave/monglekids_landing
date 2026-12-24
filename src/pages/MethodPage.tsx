@@ -45,14 +45,14 @@ const COPY = {
         body: "과학(S), 기술(T), 공학(E), 예술(A), 수학(M)을 따로 가르치지 않고 하나의 미션 안에서 자연스럽게 만나도록 설계합니다. 예를 들어 ‘다리 만들기’ 미션은 공학 + 창의 + 문제해결이 동시에 일어나는 활동입니다. 아이는 STEAM이라는 이름조차 모른 채로 STEAM을 경험합니다.",
       },
       {
-        eyebrow: "AI 컴패니언",
-        title: "정답이 아닌 좋은 질문.",
-        body: "일반 AI 튜터는 빠르고 정확한 답을 줍니다. 몽글의 AI는 그 반대입니다. ‘왜 그렇게 생각했어?’, ‘그러면 다음엔 뭐가 일어날까?’, ‘다른 방법은 없을까?’처럼 다음 한 발자국을 묻는 질문으로 아이의 생각을 한 단계 더 펼쳐줍니다.",
+        eyebrow: "아이가 먼저",
+        title: "가르치지 않고 기다립니다.",
+        body: "뭉이는 정답을 알려주지 않습니다. 가끔 그럴듯하게 틀리고, 아이가 알아채고 알려 줄 때까지 기다립니다. 아이가 먼저 해내면 뭉이가 따라 합니다.",
       },
       {
-        eyebrow: "메모리",
-        title: "아이를 기억합니다.",
-        body: "매번 새로 시작하지 않습니다. 아이의 관심사, 표현 방식, 이전 창작물을 기억하고, 다음 미션에 자연스럽게 반영합니다. 시간이 지날수록 ‘우리 아이만의 학습 흐름’이 만들어집니다.",
+        eyebrow: "리포트",
+        title: "스스로 한 것을 보여드립니다.",
+        body: "어떤 습관 이야기를 했는지, 혼자 했는지 도움을 받았는지를 부모 리포트에 적습니다. 점수는 매기지 않습니다.",
       },
       {
         eyebrow: "미션 디자인",
@@ -110,14 +110,14 @@ const COPY = {
         body: "Science, Technology, Engineering, Arts, and Math don't sit in different drawers here. A single mission like “build a bridge” quietly brings engineering, creativity, and problem-solving together at once. The child experiences STEAM without ever needing to hear the word.",
       },
       {
-        eyebrow: "AI COMPANION",
-        title: "Better questions, not faster answers.",
-        body: "A typical AI tutor races to the correct answer. Our AI does the opposite — “why did you think that?”, “what happens next?”, “is there another way?” — questions that take a small idea one more step.",
+        eyebrow: "YOUR CHILD LEADS",
+        title: "We wait instead of teaching.",
+        body: "Moong doesn't hand out answers. Sometimes Moong gets things wrong and waits until your child notices and helps. When your child goes first, Moong follows.",
       },
       {
-        eyebrow: "MEMORY",
-        title: "It remembers the child.",
-        body: "We don't start from zero each time. Interests, ways of speaking, things they made before — all of it shapes the next mission. Over weeks, a personal arc starts to form.",
+        eyebrow: "REPORT",
+        title: "You see what your child did.",
+        body: "The parent report shows which habits came up, and what your child did alone or with help. It doesn't give scores.",
       },
       {
         eyebrow: "MISSION DESIGN",

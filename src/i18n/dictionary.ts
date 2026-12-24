@@ -2,7 +2,7 @@ export type Lang = "ko" | "en";
 
 const ko = {
   meta: {
-    docTitle: "몽글키즈 · AI 캐릭터와 소통하는 창의융합교육",
+    docTitle: "몽글키즈 · 뭉이와 놀며 배우는 생활 습관",
   },
   nav: {
     play: "이렇게 놀아요",
@@ -29,7 +29,7 @@ const ko = {
     titlePre: "아이가 만든 이야기,",
     titleHighlight: "뭉이는 기억해요.",
     titlePost: "",
-    sub: "AI 친구 뭉이와 이야기하고, 그리고, 만들며 노는 만 3–7세 놀이 앱이에요.",
+    sub: "뭉이와 놀면서 손 씻기, 옷 입기, 정리하기를 익히는 만 3–7세 태블릿 앱이에요.",
     ctaSecondary: "어떻게 노는지 보기",
     socialStrong: "+1,200명",
     socialRest: "의 부모님이 출시를 기다려주셨어요",
@@ -121,10 +121,10 @@ const ko = {
     eyebrow: "FAQ",
     title: "자주 묻는 질문",
     items: [
-      { q: "몇 살 아이에게 맞나요?", a: "만 3–7세를 기준으로 만들었어요. 말로 대답할 수 있으면 충분히 즐길 수 있어요." },
-      { q: "AI 튜터랑은 뭐가 다른가요?", a: "뭉이는 정답을 알려주지 않아요. “넌 어떻게 생각해?” 하고 물어보고, 아이가 한 대답을 기억했다가 다음 놀이에서 다시 꺼내요." },
-      { q: "아이가 자라는 건 어떻게 보나요?", a: "부모 리포트에서 봐요. 오늘 아이가 한 말, 놀이 기록, 여섯 가지 힘의 변화를 한 화면에 모았어요." },
-      { q: "스크린 타임이 늘지는 않나요?", a: "화면을 쓰는 건 맞아요. 다만 아이가 말하고 움직여야 놀이가 이어지게 만들어서, 가만히 보고만 있는 시간은 거의 없어요." },
+      { q: "몇 살 아이에게 맞나요?", a: "만 3–7세를 기준으로 만들었어요. 뭉이가 말로 알려줘서 글을 몰라도 놀 수 있어요." },
+      { q: "학습 앱이랑은 뭐가 다른가요?", a: "뭉이는 가르치지 않아요. 뭉이가 틀리면 아이가 알려주고, 아이가 먼저 하면 뭉이가 따라 해요. 점수도 없고 지는 것도 없어요." },
+      { q: "아이가 자라는 건 어떻게 보나요?", a: "부모 리포트에서 봐요. 어떤 습관 이야기를 했는지, 혼자 했는지 도움을 받았는지 보여드려요." },
+      { q: "스크린 타임이 늘지는 않나요?", a: "화면을 쓰는 건 맞아요. 다만 아이가 누르고, 옮기고, 닦고, 골라야 이야기가 이어져서 가만히 보고만 있는 시간은 길지 않아요." },
       { q: "카메라랑 마이크를 꼭 켜야 하나요?", a: "아니요. 권한을 허용하지 않아도 다른 방법으로 놀 수 있어요. 켜더라도 영상과 음성 원본은 서버에 저장하지 않아요." },
     ],
   },
@@ -133,7 +133,7 @@ const ko = {
     titleHighlight: "뭉이랑 놀아볼까요?",
   },
   footer: {
-    tagline: "뭉이랑 이야기하며 노는 시간.",
+    tagline: "뭉이랑 노는 시간.",
     nav: {
       about: "About",
       experience: "Experience",
@@ -148,7 +148,7 @@ const ko = {
 
 const en: typeof ko = {
   meta: {
-    docTitle: "Monglekids · Creative Learning with AI Characters",
+    docTitle: "Monglekids · Everyday Habits Through Play",
   },
   nav: {
     play: "How kids play",
@@ -175,7 +175,7 @@ const en: typeof ko = {
     titlePre: "The stories your child makes,",
     titleHighlight: "Moong remembers.",
     titlePost: "",
-    sub: "A play app for ages 3–7. Kids talk, draw, and build things with their AI friend, Moong.",
+    sub: "A tablet app for ages 3–7. Kids wash hands, get dressed and tidy up in short stories with their friend Moong.",
     ctaSecondary: "See how it plays",
     socialStrong: "1,200+ parents",
     socialRest: " waited for launch",
@@ -267,10 +267,10 @@ const en: typeof ko = {
     eyebrow: "FAQ",
     title: "Questions parents ask",
     items: [
-      { q: "What ages is it for?", a: "It's built for ages 3–7. If your child can answer out loud, they'll have plenty of fun." },
-      { q: "How is it different from an AI tutor?", a: "Moong doesn't hand out answers. It asks “What do you think?”, remembers what your child said, and brings it back in the next play." },
-      { q: "How do I see my child growing?", a: "In the parent report: what they said today, what they played, and how six core skills are changing, all on one screen." },
-      { q: "Won't this add to screen time?", a: "It does use a screen. But play only moves forward when your child talks and moves, so there's very little sitting and watching." },
+      { q: "What ages is it for?", a: "It's built for ages 3–7. The characters talk, so children don't need to read." },
+      { q: "How is it different from a learning app?", a: "Moong doesn't teach. When Moong gets something wrong, your child helps. When your child goes first, Moong follows. There are no scores and no losing." },
+      { q: "How do I see my child growing?", a: "In the parent report. It shows which habits came up, and what your child did alone or with help." },
+      { q: "Won't this add to screen time?", a: "It does use a screen. But a story only moves forward when your child taps, drags, wipes or chooses, so it isn't just watching." },
       { q: "Do we have to turn on the camera and mic?", a: "No. Every activity has another way to play without them. And when they're on, raw video and audio are never stored on our servers." },
     ],
   },
@@ -279,7 +279,7 @@ const en: typeof ko = {
     titleHighlight: "play with Moong.",
   },
   footer: {
-    tagline: "Play time with Moong, your child's AI friend.",
+    tagline: "Play time with your child's friend, Moong.",
     nav: {
       about: "About",
       experience: "Experience",

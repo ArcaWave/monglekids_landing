@@ -28,7 +28,7 @@ const COPY = {
       {
         icon: Compass,
         title: "어디로 가는가",
-        body: "만 3–7세부터 시작해 점차 13세까지 확장합니다. 단편적 학습 앱이 아니라, 아이의 관심사와 표현이 시간 위에 쌓이는 ‘아이만의 성장 흐름’을 만드는 플랫폼이 우리의 목표입니다.",
+        body: "단편적 학습 앱이 아니라, 아이의 관심사와 표현이 시간 위에 쌓이는 ‘아이만의 성장 흐름’을 만드는 플랫폼이 우리의 목표입니다.",
       },
       {
         icon: Users,
@@ -67,7 +67,7 @@ const COPY = {
       {
         icon: Compass,
         title: "Where we're going",
-        body: "We start with kids aged 3–7 and gradually extend up to age 13. The goal isn't to be one more learning app — it's to become the platform where each child's interests and expressions accumulate over time into their own arc of growth.",
+        body: "The goal isn't to be one more learning app — it's to become the platform where each child's interests and expressions accumulate over time into their own arc of growth.",
       },
       {
         icon: Users,

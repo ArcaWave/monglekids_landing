@@ -13,22 +13,22 @@ const COPY = {
   ko: {
     eyebrow: "FAQ",
     title: "자주 묻는 질문",
-    sub: "신청 전에 부모님들이 가장 자주 묻는 것들을 카테고리별로 모았어요.",
+    sub: "부모님들이 가장 자주 묻는 것들을 카테고리별로 모았어요.",
     categories: [
       {
         title: "서비스 소개",
         items: [
           {
             q: "몽글키즈는 어떤 서비스인가요?",
-            a: "만 3–7세 아이를 위한 AI 창의 성장 동반자입니다. 매일 도착하는 작은 미션과 AI와의 대화 속에서 창의력 · 질문력 · 자기주도성 · 표현력을 키울 수 있도록 설계된 STEAM · AI 교육 경험을 제공합니다.",
+            a: "만 3–7세 아이를 위한 태블릿 앱입니다. 아이가 뭉이네 집과 마을에서 손 씻기, 옷 입기, 같이 먹기, 정리하기 같은 짧은 생활 이야기로 놀아요.",
           },
           {
-            q: "AI 튜터와는 어떻게 다른가요?",
-            a: "정답을 빨리 알려주는 튜터가 아닌, 좋은 질문으로 아이의 생각을 한 단계 더 펼쳐주는 창의 동반자입니다. ‘왜 그렇게 생각했어?’ 같은 질문으로 아이가 스스로 답을 만들어가는 흐름을 만듭니다.",
+            q: "아이는 무엇을 하나요?",
+            a: "하는 사람은 아이입니다. 뭉이가 틀리면 아이가 도와주고, 아이가 먼저 하면 뭉이가 따라 합니다. 누르고, 옮기고, 닦고, 고르면 이야기가 이어져요.",
           },
           {
             q: "기존 학습 앱과 어떻게 다른가요?",
-            a: "정해진 콘텐츠를 일방적으로 보여주는 앱이 아니라, 아이와 함께 매일의 작은 창작을 만드는 플랫폼입니다. ‘오늘 무엇을 했나’가 아니라 ‘아이가 어떻게 자라고 있나’를 중심에 둡니다.",
+            a: "문제를 풀고 점수를 받는 앱이 아닙니다. 생활 속 이야기로 놀면서 습관을 만나요. 점수도 없고 지는 것도 없습니다.",
           },
         ],
       },
@@ -36,16 +36,16 @@ const COPY = {
         title: "교육 방식",
         items: [
           {
-            q: "성장 효과는 어떻게 확인하나요?",
-            a: "부모 리포트를 통해 아이의 관심사, 질문 패턴, 창작 시도, 몰입 흐름을 한눈에 보여드립니다. 점수가 아니라 시간 위에 쌓이는 흐름으로 보여드려요.",
+            q: "아이가 무엇을 했는지 어떻게 보나요?",
+            a: "부모 리포트에서 어떤 습관 이야기를 했는지, 혼자 했는지 도움을 받았는지 보실 수 있어요. 점수는 매기지 않습니다.",
           },
           {
             q: "스크린 타임이 더 늘어나는 것 아닌가요?",
-            a: "보는 시간이 아니라 말하고, 만들고, 설명하는 시간입니다. 같은 화면 시간이 ‘만드는 시간’으로 바뀌는 것이 우리의 목표예요.",
+            a: "화면을 쓰는 앱인 것은 맞아요. 다만 아이가 직접 해야 이야기가 이어지고, 이야기 한 편은 짧게 끝나요.",
           },
           {
             q: "부모가 함께 해야 하나요?",
-            a: "혼자서도 충분히 사용할 수 있도록 설계되어 있습니다. 다만 일주일에 한 번 부모 리포트를 함께 보거나, 아이가 만든 캐릭터에 대해 함께 이야기 나누는 시간이 있으면 효과가 훨씬 깊어집니다.",
+            a: "혼자서도 충분히 사용할 수 있도록 설계되어 있습니다. 일주일에 한 번 부모 리포트를 보고, 아이가 해 본 이야기를 함께 나눠 보시면 좋아요.",
           },
         ],
       },
@@ -53,20 +53,20 @@ const COPY = {
         title: "이용 조건",
         items: [
           {
-            q: "베타 기간 가격은 얼마인가요?",
-            a: "베타 기간 동안은 무료로 제공됩니다. 정식 출시 시점에는 부모 리포트 등 일부 프리미엄 기능이 유료로 전환될 수 있으나, 베타 가족에게는 별도의 혜택과 가격 안내를 미리 드릴 예정입니다.",
+            q: "가격은 얼마인가요?",
+            a: "지금은 무료이고, 앱 안에 구매할 것이 없습니다. 유료 콘텐츠가 생기면 결제하기 전에 가격을 먼저 보여드립니다.",
           },
           {
             q: "어떤 기기에서 사용할 수 있나요?",
-            a: "현재 iOS, Android, Web 환경을 지원합니다. 베타 단계에서는 일부 기능이 특정 플랫폼부터 순차적으로 열릴 수 있습니다.",
+            a: "iPad와 안드로이드 태블릿에서 사용할 수 있습니다.",
           },
           {
             q: "인터넷이 없어도 사용할 수 있나요?",
-            a: "AI 대화와 부모 리포트 기능은 인터넷 연결이 필요합니다. 카메라 기반 미션이나 일부 창작 활동은 기기 내에서 처리되어 오프라인에서도 일부 동작합니다.",
+            a: "처음 설정할 때와 리포트를 메일이나 휴대폰으로 받을 때는 인터넷이 필요합니다. 이야기는 앱 안에 들어 있어요.",
           },
           {
             q: "한 부모 계정에서 여러 자녀를 등록할 수 있나요?",
-            a: "네, 형제·자매 여러 명을 한 부모 계정에서 각각의 프로파일로 등록할 수 있도록 설계 중입니다. 각 자녀의 학습 흐름과 부모 리포트가 별도로 관리됩니다.",
+            a: "네, 한 부모 계정에 여덟 명까지 아이 프로필을 만들 수 있습니다. 놀이 기록과 부모 리포트는 아이마다 따로 관리됩니다.",
           },
           {
             q: "한국어 외에 영어로도 사용할 수 있나요?",
@@ -79,28 +79,11 @@ const COPY = {
         items: [
           {
             q: "자녀의 개인정보는 어떻게 보호되나요?",
-            a: "앱에는 광고 표시 없음, 사용자 추적 없음, 광고 식별자 사용 없음, 제3자 분석 도구 없음. 카메라 영상과 사진은 저장하지 않고 기기 내에서만 처리합니다. 자세한 내용은 개인정보처리방침 페이지를 참고해주세요.",
+            a: "앱에는 광고 표시 없음, 사용자 추적 없음, 광고 식별자 사용 없음, 제3자 분석 도구 없음. 카메라 영상은 기기 안에서만 잠깐 보고, 저장하거나 보내지 않습니다. 자세한 내용은 개인정보처리방침 페이지를 참고해주세요.",
           },
           {
             q: "데이터는 어디에 저장되나요?",
-            a: "기본적으로 닉네임 · 미션 진행 · 별 · 뱃지 등은 사용자 기기에만 저장됩니다. 부모 리포트 확인이나 공유 기능을 명시적으로 사용한 경우에만 일부 정보가 Supabase 기반의 회사 서버에 안전하게 보관됩니다.",
-          },
-        ],
-      },
-      {
-        title: "베타 프로그램",
-        items: [
-          {
-            q: "베타에서는 무엇을 체험할 수 있나요?",
-            a: "맞춤 창작 미션, AI 친구와의 대화, 부모 리포트 샘플을 순차적으로 제공해드립니다. 베타 가족의 피드백을 바탕으로 경험을 함께 다듬어가요.",
-          },
-          {
-            q: "베타 종료 후에는 어떻게 되나요?",
-            a: "베타 가족에게는 정식 출시 전에 별도로 안내드리며, 베타 참여에 대한 감사로 별도의 우선 혜택을 준비하고 있습니다.",
-          },
-          {
-            q: "베타 신청은 어떻게 하나요?",
-            a: "메인 페이지의 ‘베타 신청하기’ 버튼을 통해 부모 이름, 이메일, 자녀 나이를 가볍게 알려주시면 됩니다. 30초 내외면 충분해요.",
+            a: "보호자가 가입하고 동의하면 아이 프로필(닉네임, 태어난 해, 선택한 경우 성별)과 놀이 기록이 기기와 회사 서버(Supabase, 대한민국 서울)에 저장됩니다. 리포트를 만들고 다른 기기에서 이어서 놀기 위해서예요. 설정에서 언제든 내려받거나 지울 수 있습니다.",
           },
         ],
       },
@@ -109,22 +92,22 @@ const COPY = {
   en: {
     eyebrow: "FAQ",
     title: "Frequently asked questions",
-    sub: "The questions parents ask the most before signing up, grouped by topic.",
+    sub: "The questions parents ask the most, grouped by topic.",
     categories: [
       {
         title: "About the service",
         items: [
           {
             q: "What is Monglekids?",
-            a: "An AI creative growth companion for kids aged 3–7. Through daily missions and conversations with an AI friend, kids grow creativity, curiosity, self-direction, and expression — a STEAM and AI learning experience designed around the child.",
+            a: "A tablet app for kids aged 3–7. Children visit Moong's house and village and play short stories about everyday life: washing hands, getting dressed, eating together, tidying up.",
           },
           {
-            q: "How is it different from an AI tutor?",
-            a: "Not a tutor that rushes to the right answer — a creative companion that opens up the child's thinking with better questions like “why did you think that?” The child arrives at their own answer, with help.",
+            q: "What does my child do?",
+            a: "Your child is the one who does things. Sometimes Moong gets it wrong and waits for help. Sometimes your child goes first and Moong follows. Tapping, dragging, wiping and choosing move the story forward.",
           },
           {
             q: "How does it differ from existing learning apps?",
-            a: "It's not an app that pushes pre-made content. It's a platform where you and your child build daily creative moments together. The focus isn't “what did the child do today,” but “how is the child growing.”",
+            a: "It isn't an app for solving problems and earning scores. Children meet everyday habits by playing through stories. There are no scores and no losing.",
           },
         ],
       },
@@ -132,16 +115,16 @@ const COPY = {
         title: "Educational approach",
         items: [
           {
-            q: "How do you measure growth?",
-            a: "The parent report shows your child's interests, question patterns, creative attempts, and focus over time — as a flow rather than a score.",
+            q: "How do I see what my child did?",
+            a: "The parent report shows which habits came up, and what your child did alone or with help. It doesn't give scores.",
           },
           {
             q: "Won't this just add to screen time?",
-            a: "It turns watching time into speaking, making, and explaining time. The same minutes, made meaningful — that's the goal.",
+            a: "It does use a screen. But the story only moves forward when your child does something, and each story is short.",
           },
           {
             q: "Do parents need to participate?",
-            a: "It's designed so kids can use it on their own. That said, looking at the weekly parent report together or chatting about the characters your child made deepens the experience considerably.",
+            a: "It's designed so kids can use it on their own. Looking at the weekly parent report and talking about the stories your child played is a nice way to join in.",
           },
         ],
       },
@@ -149,20 +132,20 @@ const COPY = {
         title: "Practical questions",
         items: [
           {
-            q: "How much does the beta cost?",
-            a: "The beta is free. At full launch, some premium features (like the parent report) may become paid, but beta families will get advance notice and dedicated benefits.",
+            q: "How much does it cost?",
+            a: "It's free today, and there is nothing to buy in the app. If we add paid content, you will see the price before you pay.",
           },
           {
             q: "What devices does it run on?",
-            a: "iOS, Android, and Web. During the beta, some features may roll out platform by platform.",
+            a: "iPad and Android tablets.",
           },
           {
             q: "Do I need internet?",
-            a: "AI conversations and the parent report require an internet connection. Camera-based missions and some creative activities run on-device and partially work offline.",
+            a: "You need it for the first setup, and to get the report by email or on your phone. The stories themselves are inside the app.",
           },
           {
             q: "Can siblings share one parent account?",
-            a: "Yes — multiple children can have their own profile under a single parent account. Each child's growth flow and parent report are tracked separately.",
+            a: "Yes. One parent account can have up to eight child profiles. Each child has separate play records and a separate report.",
           },
           {
             q: "Is it available in English?",
@@ -175,28 +158,11 @@ const COPY = {
         items: [
           {
             q: "How is my child's information protected?",
-            a: "In the app: no ads, no user tracking, no advertising identifiers, no third-party analytics. Camera video and photos are processed on device and not stored. See the privacy policy page for full detail.",
+            a: "In the app: no ads, no user tracking, no advertising identifiers, no third-party analytics. Camera pictures are looked at only on the device, and are not saved or sent. See the privacy policy page for full detail.",
           },
           {
             q: "Where is data stored?",
-            a: "By default, nickname, mission progress, stars, and badges are stored only on the user's device. Only when you explicitly use the parent report viewing or sharing feature does any data get securely stored on our Supabase-backed servers.",
-          },
-        ],
-      },
-      {
-        title: "Beta program",
-        items: [
-          {
-            q: "What's included in the beta?",
-            a: "Tailored creative missions, AI conversations, and parent report samples — rolled out gradually. Beta family feedback shapes how we refine the experience.",
-          },
-          {
-            q: "What happens after the beta?",
-            a: "Beta families will be notified before public launch. As a thank-you, we're preparing special priority benefits for beta participants.",
-          },
-          {
-            q: "How do I sign up for the beta?",
-            a: "Use the “Join the Beta” button on the homepage and share your name, email, and your child's age. It takes about 30 seconds.",
+            a: "After a parent signs up and gives consent, the child's profile (nickname, year of birth, and gender if you choose to add it) and play records are stored on the device and on our server (Supabase, in Seoul, Republic of Korea). We use them to make the report and to let your child continue on another device. You can download or delete them at any time in Settings.",
           },
         ],
       },
@@ -215,14 +181,14 @@ export default function FAQPage() {
   const seo =
     lang === "ko"
       ? {
-          title: "FAQ · 몽글키즈 자주 묻는 질문 | 유아교육 · AI 교육 · STEAM",
+          title: "FAQ · 몽글키즈 자주 묻는 질문",
           description:
-            "몽글키즈에 대해 부모님들이 가장 자주 묻는 질문을 카테고리별로 정리했습니다. 서비스 소개, 교육 방식, 이용 조건, 개인정보 보호, 베타 프로그램.",
+            "몽글키즈에 대해 부모님들이 가장 자주 묻는 질문을 카테고리별로 정리했습니다. 서비스 소개, 교육 방식, 이용 조건, 개인정보 보호.",
         }
       : {
-          title: "FAQ · Monglekids Questions Parents Ask | Early Education, AI, STEAM",
+          title: "FAQ · Monglekids Questions Parents Ask",
           description:
-            "What parents ask most about Monglekids — organized by topic: about the service, educational approach, practical questions, privacy, and the beta program.",
+            "What parents ask most about Monglekids — organized by topic: about the service, educational approach, practical questions, and privacy.",
         };
 
   return (

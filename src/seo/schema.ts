@@ -56,7 +56,7 @@ export function websiteSchema() {
     name: SITE.brandKo,
     alternateName: SITE.brandEn,
     description:
-      "AI 캐릭터와 함께 소통하는 만 3–7세 창의융합교육 서비스. 몽글키즈는 아이가 말하고, 만들고, 표현하는 놀이로 창의성 · 사고력 · 표현력 · 사회성 · 정서를 키우는 플랫폼입니다.",
+      "만 3–7세 아이가 뭉이와 놀며 생활 습관을 익히는 태블릿 앱. 손 씻기, 옷 입기, 같이 먹기, 정리하기 같은 짧은 이야기로 놀아요.",
     inLanguage: ["ko-KR", "en-US"],
     publisher: { "@id": `${SITE.url}/#organization` },
   };
@@ -69,30 +69,26 @@ export function educationalAppSchema() {
     "@id": `${SITE.url}/#app`,
     name: SITE.brandKo,
     alternateName: SITE.brandEn,
-    operatingSystem: "iOS, Android, Web",
+    operatingSystem: "iPadOS, Android",
     installUrl: [SITE.stores.appStore.ko, SITE.stores.googlePlay],
     applicationCategory: "EducationalApplication",
-    applicationSubCategory: "STEAM, Creativity, AI Companion",
+    applicationSubCategory: "Everyday habits, Play",
     audience: {
       "@type": "EducationalAudience",
       educationalRole: "student",
       audienceType: "Children aged 3–7, Parents",
     },
     educationalUse: [
-      "Creativity development",
-      "Problem solving",
+      "Everyday habits",
       "Self-directed learning",
-      "Expression",
-      "STEAM",
-      "AI literacy",
     ],
-    learningResourceType: "Interactive mission",
+    learningResourceType: "Interactive story",
     typicalAgeRange: "3-7",
     isAccessibleForFree: true,
     inLanguage: ["ko-KR", "en-US"],
     publisher: { "@id": `${SITE.url}/#organization` },
     description:
-      "몽글키즈(Monglekids)는 AI 캐릭터와 함께 소통하는 만 3–7세 창의융합교육 서비스입니다. 매일의 놀이 미션 속에서 아이가 말하고, 만들고, 표현하며 창의성 · 사고력 · 표현력 · 사회성 · 정서를 키울 수 있도록 설계되었습니다.",
+      "몽글키즈(Monglekids)는 만 3–7세 아이를 위한 태블릿 앱입니다. 뭉이네 집과 마을에서 손 씻기, 옷 입기, 같이 먹기, 정리하기 같은 짧은 생활 이야기로 놀고, 보호자는 리포트로 어떤 습관을 했는지 봅니다.",
   };
 }
 
