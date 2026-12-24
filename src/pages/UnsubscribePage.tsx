@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { ArrowLeft, MailX, CheckCircle2 } from "lucide-react";
 import Header from "../components/Header";
@@ -48,16 +48,26 @@ const COPY = {
   },
 } as const;
 
-type Phase = "confirm" | "working" | "done" | "invalid";
+type Phase = "checking" | "confirm" | "working" | "done" | "invalid";
+
+const TOKEN_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 export default function UnsubscribePage() {
   const { lang } = useLang();
   const c = COPY[lang];
   const [params] = useSearchParams();
   const token = params.get("token") ?? "";
-  const validToken = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(token);
 
-  const [phase, setPhase] = useState<Phase>(validToken ? "confirm" : "invalid");
+  // The prerendered (SSG) HTML is built without a token, so the first browser
+  // render must not depend on it either — deciding the phase during render made
+  // hydration fail (React #425 / #418 / #423). Start neutral and look at the
+  // token once mounted, the same way AuthConfirmedPage reads its URL values.
+  const [phase, setPhase] = useState<Phase>("checking");
+
+  useEffect(() => {
+    // Decided once, on arrival; later phases (working / done / invalid) stay put.
+    setPhase((p) => (p === "checking" ? (TOKEN_RE.test(token) ? "confirm" : "invalid") : p));
+  }, [token]);
 
   const onConfirm = async () => {
     setPhase("working");
@@ -103,14 +113,19 @@ export default function UnsubscribePage() {
         ) : (
           <>
             <h1 className="mt-6 text-[24px] font-bold text-ink-900">{c.title}</h1>
-            <p className="mt-2 text-[15px] leading-relaxed text-ink-600">{c.confirmBody}</p>
-            <button
-              onClick={onConfirm}
-              disabled={phase === "working"}
-              className="mt-7 inline-flex items-center justify-center gap-2 rounded-2xl bg-grape-700 px-6 py-3.5 text-[15px] font-semibold text-white transition hover:bg-grape-800 disabled:cursor-not-allowed disabled:opacity-60 clay-shadow"
-            >
-              {phase === "working" ? c.working : c.confirm}
-            </button>
+            {/* "checking" (prerendered HTML + first browser render): title only */}
+            {phase === "checking" ? null : (
+              <>
+                <p className="mt-2 text-[15px] leading-relaxed text-ink-600">{c.confirmBody}</p>
+                <button
+                  onClick={onConfirm}
+                  disabled={phase === "working"}
+                  className="mt-7 inline-flex items-center justify-center gap-2 rounded-2xl bg-grape-700 px-6 py-3.5 text-[15px] font-semibold text-white transition hover:bg-grape-800 disabled:cursor-not-allowed disabled:opacity-60 clay-shadow"
+                >
+                  {phase === "working" ? c.working : c.confirm}
+                </button>
+              </>
+            )}
           </>
         )}
 

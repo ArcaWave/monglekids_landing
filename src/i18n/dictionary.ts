@@ -1,9 +1,6 @@
 export type Lang = "ko" | "en";
 
 const ko = {
-  meta: {
-    docTitle: "몽글키즈 · 뭉이와 놀며 배우는 생활 습관",
-  },
   nav: {
     play: "이렇게 놀아요",
     report: "부모 리포트",
@@ -147,9 +144,6 @@ const ko = {
 };
 
 const en: typeof ko = {
-  meta: {
-    docTitle: "Monglekids · Everyday Habits Through Play",
-  },
   nav: {
     play: "How kids play",
     report: "Parent report",

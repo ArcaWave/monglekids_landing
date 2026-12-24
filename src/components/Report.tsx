@@ -99,6 +99,11 @@ export default function Report() {
               <img
                 src="/media/parent-report.webp"
                 alt={r.imageAlt}
+                // The file's own size (384×800) — reserves the space before this lazy
+                // image loads, so the sections below don't jump while a #hash scroll
+                // is on its way to them.
+                width={384}
+                height={800}
                 loading="lazy"
                 decoding="async"
                 draggable={false}

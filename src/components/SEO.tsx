@@ -48,7 +48,10 @@ export default function SEO({
   const ogLocale = lang === "ko" ? SITE.defaultLocale : SITE.altLocale;
 
   return (
-    <Helmet>
+    // defer={false}: write the <head> as soon as it changes instead of on the next
+    // animation frame — a tab opened in the background has no frames, so its title
+    // would stay the prerendered (English) one until the visitor switched to it.
+    <Helmet defer={false}>
       <html lang={lang} />
       <title>{title}</title>
       <meta name="description" content={description} />

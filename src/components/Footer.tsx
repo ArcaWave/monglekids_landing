@@ -46,7 +46,12 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-grape-100/60 pt-6 text-[12px] text-ink-400 md:flex-row md:items-center">
           <p>
-            © {new Date().getFullYear()} {SITE.operator.legalName} · 몽글키즈.{" "}
+            {/* The year comes from the visitor's clock, the prerendered HTML from the
+                build's. They differ from 1 January until the next deploy (and around
+                midnight across time zones), so this one text is allowed to differ at
+                hydration — React then shows the visitor's year. */}
+            © <span suppressHydrationWarning>{new Date().getFullYear()}</span>{" "}
+            {SITE.operator.legalName} · 몽글키즈.{" "}
             {t.footer.rights}
           </p>
           <p>{t.footer.made}</p>

@@ -3,6 +3,7 @@ import {
   useCallback,
   useContext,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useState,
   type ReactNode,
@@ -27,8 +28,10 @@ const STORAGE_KEY = "mongle-lang";
  *   2. their browser's languages include a Korean locale.
  * Everything else — including the prerendered SSG HTML, which has no
  * `window` — falls back to English.
+ *
+ * Browser only, and only after mount — see LanguageProvider.
  */
-function detectInitialLang(): Lang {
+function detectLang(): Lang {
   if (typeof window === "undefined") return "en";
   try {
     const saved = window.localStorage.getItem(STORAGE_KEY);
@@ -42,8 +45,24 @@ function detectInitialLang(): Lang {
   return prefersKorean ? "ko" : "en";
 }
 
+/** useLayoutEffect in the browser; a plain effect at prerender, where layout effects never run. */
+const useIsomorphicLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>(detectInitialLang);
+  // The prerendered (SSG) HTML is always English, so the first browser render
+  // has to be English too. Picking Korean during that render made hydration
+  // fail on every page for Korean visitors (React #425 / #418 / #423, then a
+  // full client re-render). Start in English and switch right after mount.
+  //
+  // A layout effect, not a plain effect: the switch then finishes inside the
+  // same task as hydration — before the browser paints again and before any
+  // timer a mount effect started can fire (ScrollManager measures a #hash
+  // target 80ms after mount, and Korean text has different heights).
+  const [lang, setLangState] = useState<Lang>("en");
+
+  useIsomorphicLayoutEffect(() => {
+    setLangState(detectLang());
+  }, []);
 
   const setLang = useCallback((l: Lang) => {
     setLangState(l);
@@ -58,10 +77,11 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     setLang(lang === "ko" ? "en" : "ko");
   }, [lang, setLang]);
 
-  // Reflect current language on the <html> tag and document title.
+  // Reflect current language on the <html> tag. The document title is not set
+  // here: every page sets its own through <SEO>, and a site-wide title written
+  // from this effect raced with it and sometimes replaced the page's title.
   useEffect(() => {
     document.documentElement.lang = lang;
-    document.title = dict[lang].meta.docTitle;
   }, [lang]);
 
   const value = useMemo<Ctx>(
