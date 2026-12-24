@@ -5,6 +5,7 @@
 
     { "source": "/p/:token", "destination": "https://monglekids-parent-report.vercel.app/p/:token" },
     { "source": "/u/:token", "destination": "https://monglekids-parent-report.vercel.app/u/:token" },
+    { "source": "/c/:token", "destination": "https://monglekids-parent-report.vercel.app/c/:token" },
     { "source": "/r/:token", "destination": "https://jellying.vercel.app/r/:token" },
     { "source": "/_expo/:path*", "destination": "https://monglekids-parent-report.vercel.app/_expo/:path*" },
     { "source": "/assets/:path*", "destination": "https://monglekids-parent-report.vercel.app/assets/:path*" },
@@ -22,6 +23,14 @@
     },
     {
       "source": "/u/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+        { "key": "Cache-Control", "value": "private, no-store" },
+        { "key": "Referrer-Policy", "value": "no-referrer" }
+      ]
+    },
+    {
+      "source": "/c/(.*)",
       "headers": [
         { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
         { "key": "Cache-Control", "value": "private, no-store" },
